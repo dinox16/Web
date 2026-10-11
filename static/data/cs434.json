@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "1",
+    "q": "Các công cụ hỗ trợ làm việc nhóm phổ biến trong phát triển phần mềm bao gồm:",
+    "opts": {
+      "A": "Word và Excel.",
+      "B": "Asana, Trello, Microsoft To Do.",
+      "C": "Photoshop và Illustrator.",
+      "D": "VLC và Notepad."
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "2",
+    "q": "Một trong những kỹ năng quan trọng khi giải quyết xung đột trong nhóm là:",
+    "opts": {
+      "A": "Im lặng và không tham gia vào tranh luận.",
+      "B": "Để xung đột kéo dài cho đến khi tự giải quyết.",
+      "C": "Chỉ chọn ý kiến của người trưởng nhóm.",
+      "D": "Lắng nghe và tìm giải pháp công bằng cho mọi người."
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "3",
+    "q": "Mô hình phát triển phần mềm Agile là gì?",
+    "opts": {
+      "A": "Mô hình phát triển phần mềm với quy trình cứng nhắc và tuần tự.",
+      "B": "Mô hình phát triển phần mềm linh hoạt, lặp đi lặp lại, thích nghi với thay đổi yêu cầu.",
+      "C": "Mô hình sử dụng nguyên mẫu để thử nghiệm trước khi phát triển.",
+      "D": "Mô hình chỉ sử dụng một lần để phát triển phần mềm."
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "4",
+    "q": "Mô hình Prototype (Nguyên mẫu) có ưu điểm gì?",
+    "opts": {
+      "A": "Dễ dàng thay đổi yêu cầu trong suốt quá trình phát triển.",
+      "B": "Cung cấp phần mềm hoàn chỉnh ngay từ đầu.",
+      "C": "Không cần phản hồi của khách hàng.",
+      "D": "Quá trình phát triển dài và tốn kém."
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "5",
+    "q": "Quy trình phát triển phần mềm Spiral (Xoắn ốc) phù hợp với loại dự án nào?",
+    "opts": {
+      "A": "Dự án nhỏ với yêu cầu rõ ràng và ít thay đổi.",
+      "B": "Dự án không yêu cầu kiểm thử.",
+      "C": "Dự án lớn với nhiều rủi ro và yêu cầu thay đổi liên tục.",
+      "D": "Dự án không có tính linh hoạt và cần hoàn thành theo kế hoạch chi tiết."
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "6",
+    "q": "Ai là người thường chủ trì trong một buổi Technical Review?",
+    "opts": {
+      "A": "Quản lý dự án.",
+      "B": "Người kiểm thử phần mềm.",
+      "C": "Người lãnh đạo nhóm phát triển hoặc chuyên gia kỹ thuật.",
+      "D": "Khách hàng."
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "7",
+    "q": "Quản lý cấu hình phần mềm (SCM) là gì?",
+    "opts": {
+      "A": "Quá trình quản lý, kiểm soát và giám sát tất cả các thay đổi trong phần mềm và tài liệu liên quan.",
+      "B": "Quá trình phát triển mã nguồn và tính năng mới cho phần mềm.",
+      "C": "Quản lý dữ liệu và bảo mật trong phần mềm.",
+      "D": "Quản lý các yêu cầu của khách hàng đối với phần mềm."
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "8",
+    "q": "Quản lý cấu hình phần mềm giúp gì trong quá trình phát triển?",
+    "opts": {
+      "A": "Cải thiện giao diện người dùng của phần mềm.",
+      "B": "Duy trì tính nhất quán của phần mềm qua các thay đổi và phiên bản khác nhau.",
+      "C": "Đảm bảo tính bảo mật của phần mềm.",
+      "D": "Giúp người dùng tương tác tốt hơn với phần mềm."
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "9",
+    "q": "Điểm khác biệt quan trọng nhất giữa mô hình phát triển Waterfall và Agile là gì?",
+    "opts": {
+      "A": "Agile không yêu cầu tài liệu",
+      "B": "Waterfall không có sự tham gia của khách hàng",
+      "C": "Waterfall sử dụng công cụ quản lý mã nguồn Git",
+      "D": "Agile dễ thích nghi với thay đổi yêu cầu"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "10",
+    "q": "Quản lý cấu hình phần mềm giúp gì cho các dự án phần mềm quy mô lớn?",
+    "opts": {
+      "A": "Giúp phát triển phần mềm nhanh hơn.",
+      "B": "Đảm bảo phần mềm không có lỗi.",
+      "C": "Giúp theo dõi và quản lý các thay đổi phần mềm trong dự án quy mô lớn, đảm bảo tính ổn định.",
+      "D": "Tối ưu hóa giao diện người dùng của phần mềm."
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "11",
+    "q": "Việc tìm kiếm và sửa lỗi (defects) trong phần mềm giúp gì trong quá trình phát triển?",
+    "opts": {
+      "A": "Làm tăng chi phí phát triển phần mềm.",
+      "B": "Giúp cải thiện chất lượng và tính ổn định của phần mềm.",
+      "C": "Giảm thiểu thời gian phát triển phần mềm.",
+      "D": "Giúp tăng tốc quá trình triển khai phần mềm."
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "12",
+    "q": "Refactoring code là gì?",
+    "opts": {
+      "A": "Thêm các tính năng mới vào phần mềm.",
+      "B": "Kiểm tra mã nguồn để tìm lỗi.",
+      "C": "Xóa mã nguồn cũ và thay thế bằng mã nguồn mới.",
+      "D": "Cải thiện cấu trúc mã nguồn mà không thay đổi hành vi của phần mềm."
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "13",
+    "q": "Testing trong phần mềm có vai trò gì?",
+    "opts": {
+      "A": "Đảm bảo phần mềm không gặp phải lỗi bảo mật.",
+      "B": "Giúp cải thiện giao diện người dùng của phần mềm.",
+      "C": "Kiểm tra phần mềm để đảm bảo các tính năng hoạt động như mong đợi và không có lỗi.",
+      "D": "Tối ưu hóa hiệu suất phần mềm."
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "14",
+    "q": "DevOps giúp kết nối hai giai đoạn nào trong vòng đời phát triển phần mềm?",
+    "opts": {
+      "A": "Phân tích và thiết kế",
+      "B": "Triển khai và bảo trì",
+      "C": "Kiểm thử và lập kế hoạch",
+      "D": "Phát triển và vận hành"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "15",
+    "q": "Lợi ích của việc kiểm thử phần mềm bao gồm gì?",
+    "opts": {
+      "A": "Phát hiện và khắc phục các lỗi trong phần mềm trước khi phát hành.",
+      "B": "Giảm thiểu số lượng tính năng phần mềm.",
+      "C": "Cải thiện mã nguồn.",
+      "D": "Đảm bảo rằng phần mềm sẽ không gặp lỗi bảo mật."
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "16",
+    "q": "Giai đoạn nào trong phát triển phần mềm giúp xác định chức năng, quy trình và luồng dữ liệu?",
+    "opts": {
+      "A": "Bảo trì",
+      "B": "Phân tích",
+      "C": "Xây dựng",
+      "D": "Cài đặt"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "17",
+    "q": "Công cụ nào hỗ trợ nhóm phát triển làm việc linh hoạt theo phương pháp Kanban?",
+    "opts": {
+      "A": "Git",
+      "B": "Trello",
+      "C": "Eclipse",
+      "D": "Jenkins"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "18",
+    "q": "Kết quả của hoạt động khảo sát người dùng thường là gì?",
+    "opts": {
+      "A": "Tài liệu yêu cầu người dùng",
+      "B": "Tài liệu kiểm thử",
+      "C": "Tài liệu hướng dẫn sử dụng",
+      "D": "Báo cáo lỗi"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "19",
+    "q": "Kỹ thuật nào sau đây không thuộc thu thập yêu cầu phần mềm?",
+    "opts": {
+      "A": "Phỏng vấn",
+      "B": "Khảo sát",
+      "C": "Kiểm thử",
+      "D": "Quan sát"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "20",
+    "q": "Mục tiêu chính của kiểm thử chấp nhận là gì?",
+    "opts": {
+      "A": "Kiểm tra hiệu năng",
+      "B": "Kiểm thử đơn vị",
+      "C": "Phát hiện lỗi cú pháp",
+      "D": "Đảm bảo phần mềm đáp ứng yêu cầu người dùng"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "21",
+    "q": "Sơ đồ nào dùng để mô tả luồng dữ liệu giữa các tiến trình?",
+    "opts": {
+      "A": "Sơ đồ lớp",
+      "B": "Sơ đồ trạng thái",
+      "C": "Sơ đồ luồng dữ liệu",
+      "D": "Sơ đồ giao diện"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "22",
+    "q": "Khi nào nên triển khai kiểm thử hồi quy (Regression Testing)?",
+    "opts": {
+      "A": "Trước khi lập kế hoạch",
+      "B": "Sau giai đoạn khảo sát",
+      "C": "Trước khi viết tài liệu",
+      "D": "Sau khi cập nhật hoặc sửa lỗi hệ thống"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "23",
+    "q": "Trong phát triển phần mềm, công cụ nào dùng để quản lý phiên bản mã nguồn?",
+    "opts": {
+      "A": "Trello",
+      "B": "PowerPoint",
+      "C": "Git",
+      "D": "Draw.io"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "24",
+    "q": "Đâu là công cụ mô phỏng và thiết kế sơ đồ UML?",
+    "opts": {
+      "A": "Excel",
+      "B": "Google Sheet",
+      "C": "StarUML",
+      "D": "Chrome"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "25",
+    "q": "Sơ đồ Use Case dùng để mô tả điều gì?",
+    "opts": {
+      "A": "Giao diện người dùng",
+      "B": "Mô hình dữ liệu",
+      "C": "Mối quan hệ giữa người dùng và chức năng hệ thống",
+      "D": "Cấu trúc bảng dữ liệu"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "26",
+    "q": "Đâu là vai trò của kiểm thử đơn vị?",
+    "opts": {
+      "A": "Kiểm tra từng hàm/module nhỏ riêng lẻ",
+      "B": "Kiểm tra giao tiếp giữa các hệ thống",
+      "C": "Kiểm tra tốc độ xử lý toàn hệ thống",
+      "D": "Kiểm thử giao diện"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "27",
+    "q": "Trong phương pháp Scrum, cuộc họp hằng ngày được gọi là gì?",
+    "opts": {
+      "A": "Retrospective",
+      "B": "Planning meeting",
+      "C": "Daily Standup",
+      "D": "Sprint Demo"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "28",
+    "q": "Khi sử dụng biểu đồ Gantt, trục ngang thể hiện yếu tố nào?",
+    "opts": {
+      "A": "Nhân lực",
+      "B": "Thời gian",
+      "C": "Chi phí",
+      "D": "Rủi ro"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "29",
+    "q": "Đâu là lợi ích khi sử dụng mô hình phát triển lặp (Iterative model)?",
+    "opts": {
+      "A": "Không có phản hồi từ khách hàng",
+      "B": "Có thể cải tiến phần mềm qua từng vòng",
+      "C": "Không cần kiểm thử",
+      "D": "Dễ dàng bỏ qua bước thiết kế"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "30",
+    "q": "Sau khi hệ thống được bàn giao, hoạt động nào sau đây là cần thiết nhất?",
+    "opts": {
+      "A": "Khảo sát nhu cầu",
+      "B": "Bảo trì hệ thống",
+      "C": "Vẽ sơ đồ lớp",
+      "D": "Tạo mã nguồn"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "31",
+    "q": "Teamwork trong phát triển phần mềm là gì?",
+    "opts": {
+      "A": "Là sự hợp tác giữa các thành viên trong một nhóm để đạt được mục tiêu chung.",
+      "B": "Là công việc cá nhân của mỗi lập trình viên.",
+      "C": "Là quá trình một nhóm làm việc cùng nhau để phát triển phần mềm.",
+      "D": "Là việc chia sẻ công việc mà không cần hợp tác."
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "32",
+    "q": "Mô hình nào phù hợp khi khách hàng thường xuyên thay đổi yêu cầu?",
+    "opts": {
+      "A": "Waterfall",
+      "B": "Agile",
+      "C": "V-Model",
+      "D": "RAD"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "33",
+    "q": "Công cụ nào thường dùng để quản lý mã nguồn trong các dự án phần mềm?",
+    "opts": {
+      "A": "Trello",
+      "B": "Jira",
+      "C": "Git",
+      "D": "MS Project"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "34",
+    "q": "Ai là người chịu trách nhiệm đảm bảo nhóm Scrum hiểu và thực hiện đúng quy trình Scrum?",
+    "opts": {
+      "A": "Scrum Master",
+      "B": "Product Owner",
+      "C": "Developer",
+      "D": "Khách hàng"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "35",
+    "q": "Trong Agile, kỹ thuật “T-shirt sizing” được dùng để làm gì?",
+    "opts": {
+      "A": "Phân tích chi phí",
+      "B": "Ước lượng độ lớn công việc",
+      "C": "Chia nhóm phát triển",
+      "D": "Giao tiếp với khách hàng"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "36",
+    "q": "Jira là công cụ phổ biến hỗ trợ cho quy trình quản lý dự án theo phương pháp nào?",
+    "opts": {
+      "A": "Waterfall",
+      "B": "Agile",
+      "C": "Spiral",
+      "D": "Component-based"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "37",
+    "q": "Refactoring code là gì?",
+    "opts": {
+      "A": "Thêm các tính năng mới vào phần mềm.",
+      "B": "Kiểm tra mã nguồn để tìm lỗi.",
+      "C": "Xóa mã nguồn cũ và thay thế bằng mã nguồn mới.",
+      "D": "Cải thiện cấu trúc mã nguồn mà không thay đổi hành vi của phần mềm."
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "38",
+    "q": "Thông thường thì thứ tự của các hoạt động kiểm thử phần mềm được diễn ra như thế nào? (1) Kiểm thử tích hợp (Integration testing) (2) Kiểm thử đơn vị (Unit testing) (3) Kiểm thử hệ thống (System testing) (4) Kiểm thử chấp nhận (Acceptance testing)",
+    "opts": {
+      "A": "1 => 2 => 3 => 4",
+      "B": "4 => 3 => 2 => 1",
+      "C": "2 => 1 => 3 => 4",
+      "D": "4 => 1 => 3 => 2"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "39",
+    "q": "Điểm khác biệt quan trọng nhất giữa mô hình phát triển Waterfall và Agile là gì?",
+    "opts": {
+      "A": "Agile không yêu cầu tài liệu",
+      "B": "Agile dễ thích nghi với thay đổi yêu cầu",
+      "C": "Waterfall sử dụng công cụ quản lý mã nguồn Git",
+      "D": "Waterfall không có sự tham gia của khách hàng"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "40",
+    "q": "Các bước cơ bản trong Technical Review gồm?",
+    "opts": {
+      "A": "Phân tích mã nguồn và kiểm thử.",
+      "B": "Đánh giá yêu cầu và phát triển phần mềm.",
+      "C": "Phát hiện lỗi, kiểm tra tính hợp lệ và cải tiến chất lượng.",
+      "D": "Chỉ kiểm tra kết quả của dự án."
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "41",
+    "q": "Công cụ nào sau đây hỗ trợ lập biểu đồ Gantt?",
+    "opts": {
+      "A": "Git",
+      "B": "Microsoft Project",
+      "C": "Jira",
+      "D": "Visual Studio"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "42",
+    "q": "Lý do nên áp dụng công cụ quản lý dự án là gì?",
+    "opts": {
+      "A": "Tốn thời gian",
+      "B": "Tăng hiệu quả, theo dõi tiến độ tốt",
+      "C": "Tăng chi phí",
+      "D": "Giảm tính minh bạch"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "43",
+    "q": "DevOps giúp kết nối hai giai đoạn nào trong vòng đời phát triển phần mềm?",
+    "opts": {
+      "A": "Phân tích và thiết kế",
+      "B": "Triển khai và bảo trì",
+      "C": "Phát triển và vận hành",
+      "D": "Kiểm thử và lập kế hoạch"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "44",
+    "q": "Test case là gì trong kiểm thử phần mềm?",
+    "opts": {
+      "A": "Một đoạn mã kiểm thử",
+      "B": "Tập hợp đầu vào, hành động và kết quả mong đợi",
+      "C": "Một công cụ",
+      "D": "Một mô hình phát triển"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "45",
+    "q": "Quy trình phần mềm mà trong đó tất cả các hoạt động được lên kế hoạch trước và tiến độ được đo lường dựa trên kế hoạch này được gọi là quy trình gì?",
+    "opts": {
+      "A": "Plan-driven process",
+      "B": "Agile process",
+      "C": "Component-based process",
+      "D": "Reuse-oriented process"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "46",
+    "q": "Burndown chart trong Scrum thể hiện điều gì?",
+    "opts": {
+      "A": "Sự tăng trưởng tính năng",
+      "B": "Số lượng công việc còn lại",
+      "C": "Chi phí của dự án",
+      "D": "Sự phân phối nhân lực"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "47",
+    "q": "Sprint là gì trong Scrum?",
+    "opts": {
+      "A": "Một công việc lớn",
+      "B": "Một chu kỳ phát triển ngắn",
+      "C": "Một vai trò trong nhóm",
+      "D": "Một biểu đồ"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "48",
+    "q": "Trong quản lý rủi ro, bước đầu tiên là gì?",
+    "opts": {
+      "A": "Nhận diện rủi ro",
+      "B": "Giảm nhẹ rủi ro",
+      "C": "Phân tích ảnh hưởng",
+      "D": "Theo dõi rủi ro"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "49",
+    "q": "Giai đoạn nào trong phát triển phần mềm giúp xác định chức năng, quy trình và luồng dữ liệu?",
+    "opts": {
+      "A": "Bảo trì",
+      "B": "Phân tích",
+      "C": "Xây dựng",
+      "D": "Cài đặt"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "50",
+    "q": "Công cụ nào hỗ trợ nhóm phát triển làm việc linh hoạt theo phương pháp Kanban?",
+    "opts": {
+      "A": "GitHub",
+      "B": "Trello",
+      "C": "Eclipse",
+      "D": "Jenkins"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "51",
+    "q": "Kết quả của hoạt động khảo sát người dùng thường là gì?",
+    "opts": {
+      "A": "Tài liệu yêu cầu người dùng",
+      "B": "Tài liệu kiểm thử",
+      "C": "Tài liệu hướng dẫn sử dụng",
+      "D": "Báo cáo lỗi"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "52",
+    "q": "Kỹ thuật nào sau đây không thuộc thu thập yêu cầu phần mềm?",
+    "opts": {
+      "A": "Phỏng vấn",
+      "B": "Khảo sát",
+      "C": "Kiểm thử",
+      "D": "Quan sát"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "53",
+    "q": "Mục tiêu chính của kiểm thử chấp nhận (Acceptance Testing) là gì?",
+    "opts": {
+      "A": "Kiểm tra hiệu năng",
+      "B": "Kiểm thử đơn vị",
+      "C": "Phát hiện lỗi cú pháp",
+      "D": "Đảm bảo phần mềm đáp ứng yêu cầu người dùng"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "54",
+    "q": "Sơ đồ nào dùng để mô tả luồng dữ liệu giữa các tiến trình?",
+    "opts": {
+      "A": "Sơ đồ lớp",
+      "B": "Sơ đồ trạng thái",
+      "C": "Sơ đồ luồng dữ liệu",
+      "D": "Sơ đồ giao diện"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "55",
+    "q": "Khi nào nên triển khai kiểm thử hồi quy (Regression Testing)?",
+    "opts": {
+      "A": "Trước khi lập kế hoạch",
+      "B": "Sau giai đoạn khảo sát",
+      "C": "Trước khi viết tài liệu",
+      "D": "Sau khi cập nhật hoặc sửa lỗi hệ thống"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": "56",
+    "q": "Trong phát triển phần mềm, công cụ nào dùng để quản lý phiên bản mã nguồn?",
+    "opts": {
+      "A": "Trello",
+      "B": "PowerPoint",
+      "C": "Git",
+      "D": "Draw.io"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "57",
+    "q": "Đâu là công cụ mô phỏng và thiết kế sơ đồ UML?",
+    "opts": {
+      "A": "Excel",
+      "B": "Google Sheet",
+      "C": "StarUML",
+      "D": "Chrome"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "58",
+    "q": "Sơ đồ Use Case dùng để mô tả điều gì?",
+    "opts": {
+      "A": "Giao diện người dùng",
+      "B": "Mô hình dữ liệu",
+      "C": "Mối quan hệ giữa người dùng và chức năng hệ thống",
+      "D": "Cấu trúc bảng dữ liệu"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "59",
+    "q": "Đâu là vai trò của kiểm thử đơn vị (Unit Testing)?",
+    "opts": {
+      "A": "Kiểm tra từng hàm/module nhỏ riêng lẻ",
+      "B": "Kiểm tra giao tiếp giữa các hệ thống",
+      "C": "Kiểm tra tốc độ xử lý toàn hệ thống",
+      "D": "Kiểm thử giao diện"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": "60",
+    "q": "Trong phương pháp Scrum, cuộc họp hằng ngày được gọi là gì?",
+    "opts": {
+      "A": "Retrospective",
+      "B": "Planning meeting",
+      "C": "Daily Standup",
+      "D": "Sprint Demo"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "61",
+    "q": "Khi sử dụng biểu đồ Gantt, trục ngang thể hiện yếu tố nào?",
+    "opts": {
+      "A": "Nhân lực",
+      "B": "Thời gian",
+      "C": "Chi phí",
+      "D": "Rủi ro"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "62",
+    "q": "Đâu là lợi ích khi sử dụng mô hình phát triển lặp (Iterative model)?",
+    "opts": {
+      "A": "Không có phản hồi từ khách hàng",
+      "B": "Có thể cải tiến phần mềm qua từng vòng",
+      "C": "Không cần kiểm thử",
+      "D": "Dễ dàng bỏ qua bước thiết kế"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "63",
+    "q": "Sau khi hệ thống được bàn giao, hoạt động nào sau đây là cần thiết nhất?",
+    "opts": {
+      "A": "Khảo sát nhu cầu",
+      "B": "Bảo trì hệ thống",
+      "C": "Vẽ sơ đồ lớp",
+      "D": "Tạo mã nguồn"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "64",
+    "q": "Hoạt động nào giúp xác định nhu cầu và vấn đề của người dùng cuối?",
+    "opts": {
+      "A": "Kiểm thử hệ thống",
+      "B": "Thu thập và phân tích yêu cầu",
+      "C": "Cài đặt phần mềm",
+      "D": "Bảo trì hệ thống"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "65",
+    "q": "Tài liệu nào mô tả chi tiết yêu cầu và ràng buộc của hệ thống?",
+    "opts": {
+      "A": "Test Plan",
+      "B": "SRS (Software Requirements Specification)",
+      "C": "User Manual",
+      "D": "Source Code"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "66",
+    "q": "Trong Scrum, ai chịu trách nhiệm loại bỏ trở ngại cho nhóm?",
+    "opts": {
+      "A": "Product Owner",
+      "B": "Scrum Master",
+      "C": "Developer",
+      "D": "Stakeholder"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "67",
+    "q": "Sprint Planning được sử dụng để làm gì?",
+    "opts": {
+      "A": "Đánh giá kết quả",
+      "B": "Lập kế hoạch Sprint mới",
+      "C": "Sửa lỗi",
+      "D": "Thu thập yêu cầu"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "68",
+    "q": "Sơ đồ UML nào thể hiện tương tác theo thời gian?",
+    "opts": {
+      "A": "Sơ đồ lớp",
+      "B": "Sơ đồ tuần tự",
+      "C": "Sơ đồ Use Case",
+      "D": "Sơ đồ thành phần"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "69",
+    "q": "System Testing được thực hiện khi nào?",
+    "opts": {
+      "A": "Trước khi code",
+      "B": "Sau unit test",
+      "C": "Sau khi tích hợp hệ thống",
+      "D": "Sau bàn giao"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "70",
+    "q": "Công cụ nào dùng để quản lý dự án Agile?",
+    "opts": {
+      "A": "Microsoft Word",
+      "B": "PowerPoint",
+      "C": "Jira",
+      "D": "Paint"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "71",
+    "q": "Loại kiểm thử nào thuộc kiểm thử phi chức năng?",
+    "opts": {
+      "A": "Unit test",
+      "B": "Integration test",
+      "C": "Performance test",
+      "D": "Acceptance test"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "72",
+    "q": "Product Backlog trong Scrum là gì?",
+    "opts": {
+      "A": "Danh sách lỗi",
+      "B": "Danh sách yêu cầu và tính năng",
+      "C": "Kế hoạch test",
+      "D": "Thành viên nhóm"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "73",
+    "q": "Regression Testing dùng để làm gì?",
+    "opts": {
+      "A": "Tìm lỗi cú pháp",
+      "B": "Đảm bảo chức năng cũ vẫn hoạt động",
+      "C": "Kiểm tra giao diện",
+      "D": "Kiểm thử yêu cầu"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "74",
+    "q": "Hoạt động nào không thuộc kiểm thử phần mềm?",
+    "opts": {
+      "A": "Thiết kế test case",
+      "B": "Thực thi test case",
+      "C": "Thu thập yêu cầu",
+      "D": "Báo cáo lỗi"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "75",
+    "q": "Mục tiêu chính của Continuous Integration là gì?",
+    "opts": {
+      "A": "Triển khai phần mềm",
+      "B": "Tích hợp code thường xuyên để phát hiện lỗi sớm",
+      "C": "Viết tài liệu",
+      "D": "Quản lý yêu cầu"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "76",
+    "q": "Trong SDLC, giai đoạn nào chuyển đổi yêu cầu thành thiết kế kỹ thuật chi tiết?",
+    "opts": {
+      "A": "Phân tích",
+      "B": "Thiết kế",
+      "C": "Bảo trì",
+      "D": "Triển khai"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "77",
+    "q": "Trong Scrum, ai chịu trách nhiệm tối đa hóa giá trị sản phẩm và đại diện cho khách hàng?",
+    "opts": {
+      "A": "Scrum Master",
+      "B": "Developer",
+      "C": "Product Owner",
+      "D": "Tester"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "78",
+    "q": "Tài liệu nào mô tả các kịch bản tương tác giữa người dùng và hệ thống?",
+    "opts": {
+      "A": "Class Diagram",
+      "B": "Use Case",
+      "C": "Test Case",
+      "D": "SRS"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "79",
+    "q": "Hoạt động nào sau đây không thuộc giai đoạn phân tích hệ thống?",
+    "opts": {
+      "A": "Xác định yêu cầu",
+      "B": "Xây dựng Use Case",
+      "C": "Lập trình chức năng",
+      "D": "Mô hình hóa nghiệp vụ"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "80",
+    "q": "Lợi ích chính của việc kiểm thử sớm trong dự án phần mềm là gì?",
+    "opts": {
+      "A": "Tăng độ phức tạp",
+      "B": "Giảm chi phí sửa lỗi về sau",
+      "C": "Giảm số lượng tài liệu",
+      "D": "Tăng thời gian phát triển"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "81",
+    "q": "Sơ đồ nào trong UML thường dùng để biểu diễn luồng xử lý hoặc quy trình?",
+    "opts": {
+      "A": "Sơ đồ lớp",
+      "B": "Sơ đồ tuần tự",
+      "C": "Sơ đồ hoạt động",
+      "D": "Sơ đồ thành phần"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "82",
+    "q": "Mục tiêu chính của Sprint Review trong Scrum là gì?",
+    "opts": {
+      "A": "Lập kế hoạch Sprint",
+      "B": "Trình bày và nhận phản hồi về sản phẩm",
+      "C": "Phân công nhiệm vụ",
+      "D": "Kiểm thử hệ thống"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "83",
+    "q": "Nền tảng nào thường được sử dụng để quản lý và lưu trữ mã nguồn?",
+    "opts": {
+      "A": "Figma",
+      "B": "Trello",
+      "C": "GitHub",
+      "D": "Jira"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "84",
+    "q": "Loại kiểm thử nào xác nhận hệ thống đáp ứng yêu cầu người dùng cuối?",
+    "opts": {
+      "A": "Integration Testing",
+      "B": "Unit Testing",
+      "C": "Acceptance Testing",
+      "D": "Regression Testing"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "85",
+    "q": "Hạn chế lớn nhất của mô hình Waterfall là gì?",
+    "opts": {
+      "A": "Thiếu tài liệu",
+      "B": "Khó thay đổi khi yêu cầu biến động",
+      "C": "Không có kiểm thử",
+      "D": "Tốn ít thời gian"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": "86",
+    "q": "Trong Scrum, hoạt động nào nhằm cập nhật và làm rõ Product Backlog?",
+    "opts": {
+      "A": "Sprint Review",
+      "B": "Sprint Planning",
+      "C": "Backlog Refinement",
+      "D": "Daily Scrum"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "87",
+    "q": "Công cụ nào thường dùng để vẽ sơ đồ hệ thống trực tuyến?",
+    "opts": {
+      "A": "Word",
+      "B": "PowerPoint",
+      "C": "Draw.io",
+      "D": "Chrome"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "88",
+    "q": "Mục tiêu chính của DevOps là gì?",
+    "opts": {
+      "A": "Giảm giao tiếp giữa các nhóm",
+      "B": "Tách biệt phát triển và vận hành",
+      "C": "Tăng tốc phát triển và triển khai",
+      "D": "Loại bỏ kiểm thử"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "89",
+    "q": "Tài liệu nào giúp người dùng cuối hiểu cách sử dụng hệ thống sau khi triển khai?",
+    "opts": {
+      "A": "Design Document",
+      "B": "Test Report",
+      "C": "User Manual",
+      "D": "SRS"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": "90",
+    "q": "Mục đích chính của việc sử dụng hệ thống quản lý phiên bản (Version Control System) là gì?",
+    "opts": {
+      "A": "Tăng tốc độ biên dịch chương trình.",
+      "B": "Theo dõi lịch sử thay đổi và hỗ trợ nhiều người cùng phát triển mã nguồn.",
+      "C": "Tự động kiểm thử phần mềm.",
+      "D": "Thay thế hoàn toàn công cụ quản lý dự án."
+    },
+    "ans": "B",
+    "type": "mcq"
+  }
+]
