@@ -1,314 +1,187 @@
-"""MongoDB connector + JSON fallback.
-
-Khi MONGODB_URI không có hoặc chưa kết nối được, user lưu ở file JSON.
-
-Serverless (AWS Lambda `/var/task` chỉ đọc): không ghi được `back/users.json`.
-- Nên đặt MONGODB_URI trên env deploy, hoặc
-- USER_JSON_PATH trỏ thư mục ghi được (ví dụ `/tmp/pfs_users.json`).
-
-Nếu không có env, module tự dùng thư mục tạm hệ thống khi `back/` không ghi được.
-"""
-
 from __future__ import annotations
 
 import json
 import os
-import tempfile
 import threading
-import time
-from datetime import datetime, timedelta, timezone
-from typing import Any, Dict, List, Optional
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Optional
 
-_BUNDLED_USER_FILE = os.path.join(os.path.dirname(__file__), "users.json")
-_TMP_USER_FILE = os.path.join(tempfile.gettempdir(), "pfs_users.json")
-USER_FILE = _BUNDLED_USER_FILE
-_cached_users_json_path: Optional[str] = None
+from flask import current_app
+from pymongo import MongoClient, ReturnDocument
+from pymongo.errors import DuplicateKeyError, PyMongoError
 
-_client = None
-_db = None
-_connection_error: Optional[str] = None
-_mongo_retry_after_monotonic: float = 0.0
-_MONGO_RETRY_COOLDOWN_SEC = 45.0
+from .config import env_bool, env_str
 
-_otp_lock = threading.Lock()
-_otp_memory: Dict[str, Dict[str, Any]] = {}
+Record = dict[str, Any]
+
+DEFAULT_JSON_PATH = Path(__file__).resolve().parent.parent / "instance" / "users.json"
 
 
-def _effective_users_json_path() -> str:
-    """Đường file JSON user: USER_JSON_PATH, hoặc back/users.json (nếu ghi được), hoặc /tmp."""
-    global _cached_users_json_path
-    if _cached_users_json_path is not None:
-        return _cached_users_json_path
-    override = (os.environ.get("USER_JSON_PATH") or "").strip()
-    if override:
-        _cached_users_json_path = os.path.abspath(override)
-        return _cached_users_json_path
-    parent = os.path.dirname(os.path.abspath(_BUNDLED_USER_FILE))
-    try:
-        if os.path.isdir(parent) and os.access(parent, os.W_OK):
-            test = os.path.join(parent, ".pfs_write_test")
-            try:
-                with open(test, "wb") as t:
-                    t.write(b"0")
-                os.remove(test)
-                _cached_users_json_path = _BUNDLED_USER_FILE
-                return _cached_users_json_path
-            except OSError:
-                pass
-    except OSError:
-        pass
-    _cached_users_json_path = _TMP_USER_FILE
-    return _cached_users_json_path
+class ConfigurationError(RuntimeError):
+    pass
 
 
-def _now() -> datetime:
+def utcnow() -> datetime:
     return datetime.now(timezone.utc)
 
 
-def _load_json_users() -> List[Dict[str, Any]]:
-    path = _effective_users_json_path()
-    try:
-        with open(path, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        return []
+class MongoStore:
+    def __init__(self, uri: str, db_name: str, users_coll: str, otp_coll: str):
+        self._client = MongoClient(uri, serverSelectionTimeoutMS=5000, tz_aware=True)
+        database = self._client[db_name]
+        self._users = database[users_coll]
+        self._otps = database[otp_coll]
+        self._indexes_ready = False
+        self._lock = threading.Lock()
 
+    def _ensure_indexes(self) -> None:
+        if self._indexes_ready:
+            return
+        with self._lock:
+            if self._indexes_ready:
+                return
+            self._users.create_index("username", unique=True)
+            self._users.create_index("email", unique=True)
+            self._otps.create_index("expires_at", expireAfterSeconds=0)
+            self._otps.create_index([("email", 1), ("purpose", 1)])
+            self._indexes_ready = True
 
-def _save_json_users(users: List[Dict[str, Any]]) -> None:
-    path = _effective_users_json_path()
-    directory = os.path.dirname(path)
-    if directory:
-        os.makedirs(directory, exist_ok=True)
-    tmp_path = path + ".tmp"
-    with open(tmp_path, "w", encoding="utf-8") as f:
-        json.dump(users, f, ensure_ascii=False, indent=4)
-    os.replace(tmp_path, path)
-
-
-def _connect() -> None:
-    """Kết nối MongoDB nếu có MONGODB_URI. Bỏ qua nếu chưa cấu hình.
-
-    Lỗi mạng tạm thời không còn chặn thử lại vĩnh viễn (cooldown giữa các lần thử).
-    """
-    global _client, _db, _connection_error, _mongo_retry_after_monotonic
-
-    if _client is not None:
-        return
-
-    uri = (os.environ.get("MONGODB_URI") or "").strip()
-    if not uri:
-        _db = None
-        _connection_error = "MONGODB_URI chưa được cấu hình - dùng JSON fallback"
-        return
-
-    now_m = time.monotonic()
-    if _mongo_retry_after_monotonic and now_m < _mongo_retry_after_monotonic:
-        return
-
-    client_local = None
-    try:
-        from pymongo import MongoClient
-        from pymongo.errors import PyMongoError
-
-        client_local = MongoClient(uri, serverSelectionTimeoutMS=5000)
-        client_local.admin.command("ping")
-        db_name = os.environ.get("MONGODB_DB", "pfs_db")
-        db_local = client_local[db_name]
+    def ping(self) -> bool:
         try:
-            users = db_local[os.environ.get("MONGODB_USERS_COLL", "users")]
-            users.create_index("username", unique=True)
-            users.create_index("email", unique=True)
-            otp_coll = db_local[os.environ.get("MONGODB_OTP_COLL", "otp_codes")]
-            otp_coll.create_index("expires_at", expireAfterSeconds=0)
-            otp_coll.create_index([("email", 1), ("purpose", 1)])
+            self._client.admin.command("ping")
+            return True
         except PyMongoError:
-            pass
-        _client = client_local
-        _db = db_local
-        client_local = None
-        _connection_error = None
-        _mongo_retry_after_monotonic = 0.0
-    except Exception as e:
-        if client_local is not None:
-            try:
-                client_local.close()
-            except Exception:
-                pass
-        _client = None
-        _db = None
-        _connection_error = f"Không kết nối được MongoDB: {e}"
-        _mongo_retry_after_monotonic = now_m + _MONGO_RETRY_COOLDOWN_SEC
+            return False
 
+    def find_user(self, *, username: str = "", email: str = "") -> Optional[Record]:
+        self._ensure_indexes()
+        query = {"username": username} if username else {"email": email}
+        return self._users.find_one(query, {"_id": 0})
 
-def is_using_mongo() -> bool:
-    _connect()
-    return _db is not None
-
-
-def connection_status() -> str:
-    _connect()
-    if _db is not None:
-        return f"MongoDB OK (db={_db.name})"
-    return _connection_error or "Chưa cấu hình MongoDB"
-
-
-# ============ USERS API ============
-
-def get_user_by_username(username: str) -> Optional[Dict[str, Any]]:
-    username = (username or "").strip()
-    if not username:
-        return None
-    _connect()
-    if _db is not None:
-        coll = _db[os.environ.get("MONGODB_USERS_COLL", "users")]
-        doc = coll.find_one({"username": username})
-        if doc:
-            doc.pop("_id", None)
-        return doc
-    for u in _load_json_users():
-        if u.get("username") == username:
-            return u
-    return None
-
-
-def get_user_by_email(email: str) -> Optional[Dict[str, Any]]:
-    email = (email or "").strip().lower()
-    if not email:
-        return None
-    _connect()
-    if _db is not None:
-        coll = _db[os.environ.get("MONGODB_USERS_COLL", "users")]
-        doc = coll.find_one({"email": email})
-        if doc:
-            doc.pop("_id", None)
-        return doc
-    for u in _load_json_users():
-        if (u.get("email") or "").lower() == email:
-            return u
-    return None
-
-
-def create_user(username: str, email: str, password_hash: str) -> bool:
-    username = username.strip()
-    email = email.strip().lower()
-    if get_user_by_username(username) or get_user_by_email(email):
-        return False
-    doc = {
-        "username": username,
-        "email": email,
-        "passwd": password_hash,
-        "created_at": _now().isoformat(),
-    }
-    _connect()
-    if _db is not None:
-        coll = _db[os.environ.get("MONGODB_USERS_COLL", "users")]
+    def create_user(self, user: Record) -> bool:
+        self._ensure_indexes()
         try:
-            from pymongo.errors import DuplicateKeyError, PyMongoError
-
-            coll.insert_one(dict(doc))
+            self._users.insert_one(dict(user))
             return True
         except DuplicateKeyError:
             return False
-        except PyMongoError:
-            return False
-    users = _load_json_users()
-    users.append(doc)
-    try:
-        _save_json_users(users)
-        return True
-    except OSError:
-        return False
 
+    def update_password(self, email: str, password_hash: str, changed_at: str) -> bool:
+        result = self._users.update_one(
+            {"email": email},
+            {"$set": {"passwd": password_hash, "password_changed_at": changed_at}},
+        )
+        return result.matched_count > 0
 
-def update_user_password(email: str, new_password_hash: str) -> bool:
-    email = email.strip().lower()
-    _connect()
-    if _db is not None:
-        coll = _db[os.environ.get("MONGODB_USERS_COLL", "users")]
-        result = coll.update_one({"email": email}, {"$set": {"passwd": new_password_hash}})
-        return result.modified_count > 0
-    users = _load_json_users()
-    found = False
-    for u in users:
-        if (u.get("email") or "").lower() == email:
-            u["passwd"] = new_password_hash
-            found = True
-    if found:
-        try:
-            _save_json_users(users)
-            return True
-        except OSError:
-            return False
-    return False
+    def save_otp(self, record: Record) -> None:
+        self._ensure_indexes()
+        key = {"email": record["email"], "purpose": record["purpose"]}
+        self._otps.replace_one(key, record, upsert=True)
 
+    def get_otp(self, email: str, purpose: str) -> Optional[Record]:
+        return self._otps.find_one({"email": email, "purpose": purpose}, {"_id": 0})
 
-# ============ OTP API ============
-
-def save_otp(email: str, code_hash: str, purpose: str, ttl_minutes: int) -> None:
-    email = email.strip().lower()
-    expires_at = _now() + timedelta(minutes=ttl_minutes)
-    _connect()
-    if _db is not None:
-        coll = _db[os.environ.get("MONGODB_OTP_COLL", "otp_codes")]
-        coll.delete_many({"email": email, "purpose": purpose})
-        coll.insert_one({
-            "email": email,
-            "purpose": purpose,
-            "code_hash": code_hash,
-            "expires_at": expires_at,
-            "attempts": 0,
-            "created_at": _now(),
-        })
-        return
-    with _otp_lock:
-        _otp_memory[f"{email}|{purpose}"] = {
-            "code_hash": code_hash,
-            "expires_at": expires_at,
-            "attempts": 0,
-            "created_at": _now(),
-        }
-
-
-def get_otp(email: str, purpose: str) -> Optional[Dict[str, Any]]:
-    email = email.strip().lower()
-    _connect()
-    if _db is not None:
-        coll = _db[os.environ.get("MONGODB_OTP_COLL", "otp_codes")]
-        doc = coll.find_one({"email": email, "purpose": purpose})
-        if doc:
-            doc.pop("_id", None)
-        return doc
-    with _otp_lock:
-        return _otp_memory.get(f"{email}|{purpose}")
-
-
-def increment_otp_attempts(email: str, purpose: str) -> int:
-    email = email.strip().lower()
-    _connect()
-    if _db is not None:
-        coll = _db[os.environ.get("MONGODB_OTP_COLL", "otp_codes")]
-        from pymongo.collection import ReturnDocument
-
-        doc = coll.find_one_and_update(
-            {"email": email, "purpose": purpose},
+    def take_otp_attempt(self, email: str, purpose: str, max_attempts: int) -> Optional[Record]:
+        record = self._otps.find_one_and_update(
+            {"email": email, "purpose": purpose, "attempts": {"$lt": max_attempts}},
             {"$inc": {"attempts": 1}},
             return_document=ReturnDocument.AFTER,
         )
-        return doc.get("attempts", 0) if doc else 0
-    with _otp_lock:
-        key = f"{email}|{purpose}"
-        if key in _otp_memory:
-            _otp_memory[key]["attempts"] = _otp_memory[key].get("attempts", 0) + 1
-            return _otp_memory[key]["attempts"]
-    return 0
+        if record:
+            record.pop("_id", None)
+        return record
+
+    def delete_otp(self, email: str, purpose: str) -> bool:
+        return self._otps.delete_one({"email": email, "purpose": purpose}).deleted_count > 0
 
 
-def delete_otp(email: str, purpose: str) -> None:
-    email = email.strip().lower()
-    _connect()
-    if _db is not None:
-        coll = _db[os.environ.get("MONGODB_OTP_COLL", "otp_codes")]
-        coll.delete_many({"email": email, "purpose": purpose})
-        return
-    with _otp_lock:
-        _otp_memory.pop(f"{email}|{purpose}", None)
+class JsonStore:
+    def __init__(self, path: Path):
+        self._path = Path(path)
+        self._lock = threading.Lock()
+        self._otps: dict[tuple[str, str], Record] = {}
+
+    def ping(self) -> bool:
+        return True
+
+    def _read(self) -> list[Record]:
+        try:
+            return json.loads(self._path.read_text(encoding="utf-8"))
+        except FileNotFoundError:
+            return []
+
+    def _write(self, users: list[Record]) -> None:
+        self._path.parent.mkdir(parents=True, exist_ok=True)
+        tmp_path = self._path.with_name(self._path.name + ".tmp")
+        tmp_path.write_text(json.dumps(users, ensure_ascii=False, indent=2), encoding="utf-8")
+        os.replace(tmp_path, self._path)
+
+    def find_user(self, *, username: str = "", email: str = "") -> Optional[Record]:
+        field, value = ("username", username) if username else ("email", email)
+        with self._lock:
+            return next((dict(u) for u in self._read() if u.get(field) == value), None)
+
+    def create_user(self, user: Record) -> bool:
+        with self._lock:
+            users = self._read()
+            if any(u.get("username") == user["username"] or u.get("email") == user["email"] for u in users):
+                return False
+            users.append(dict(user))
+            self._write(users)
+            return True
+
+    def update_password(self, email: str, password_hash: str, changed_at: str) -> bool:
+        with self._lock:
+            users = self._read()
+            matched = [u for u in users if u.get("email") == email]
+            for user in matched:
+                user["passwd"] = password_hash
+                user["password_changed_at"] = changed_at
+            if matched:
+                self._write(users)
+            return bool(matched)
+
+    def save_otp(self, record: Record) -> None:
+        with self._lock:
+            self._otps[(record["email"], record["purpose"])] = dict(record)
+
+    def get_otp(self, email: str, purpose: str) -> Optional[Record]:
+        with self._lock:
+            record = self._otps.get((email, purpose))
+            return dict(record) if record else None
+
+    def take_otp_attempt(self, email: str, purpose: str, max_attempts: int) -> Optional[Record]:
+        with self._lock:
+            record = self._otps.get((email, purpose))
+            if not record or record["attempts"] >= max_attempts:
+                return None
+            record["attempts"] += 1
+            return dict(record)
+
+    def delete_otp(self, email: str, purpose: str) -> bool:
+        with self._lock:
+            return self._otps.pop((email, purpose), None) is not None
+
+
+Store = MongoStore | JsonStore
+
+
+def create_store() -> Store:
+    uri = env_str("MONGODB_URI")
+    if uri:
+        return MongoStore(
+            uri,
+            env_str("MONGODB_DB", "pfs_db"),
+            env_str("MONGODB_USERS_COLL", "users"),
+            env_str("MONGODB_OTP_COLL", "otp_codes"),
+        )
+    if env_bool("USE_JSON_STORE"):
+        return JsonStore(Path(env_str("USER_JSON_PATH") or DEFAULT_JSON_PATH))
+    raise ConfigurationError(
+        "Chưa cấu hình nơi lưu dữ liệu: đặt MONGODB_URI, hoặc USE_JSON_STORE=1 khi phát triển local."
+    )
+
+
+def store() -> Store:
+    return current_app.extensions["store"]
