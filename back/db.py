@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import logging
 import os
 import threading
 from datetime import datetime, timezone
@@ -9,11 +10,13 @@ from typing import Any, Optional
 
 from flask import current_app
 from pymongo import MongoClient, ReturnDocument
-from pymongo.errors import DuplicateKeyError, PyMongoError
+from pymongo.errors import DuplicateKeyError, OperationFailure, PyMongoError
 
 from .config import env_bool, env_str
 
 Record = dict[str, Any]
+
+logger = logging.getLogger(__name__)
 
 DEFAULT_JSON_PATH = Path(__file__).resolve().parent.parent / "instance" / "users.json"
 
@@ -24,6 +27,22 @@ class ConfigurationError(RuntimeError):
 
 def utcnow() -> datetime:
     return datetime.now(timezone.utc)
+
+
+def _ensure_index(collection, keys: list[tuple[str, int]], **options: Any) -> None:
+    existing = next((i for i in collection.list_indexes() if list(i["key"].items()) == keys), None)
+    if existing is None:
+        try:
+            collection.create_index(keys, **options)
+        except OperationFailure:
+            logger.exception("Không tạo được index %s trên %s", keys, collection.name)
+        return
+    missing = {k: v for k, v in options.items() if existing.get(k) != v}
+    if missing:
+        logger.warning(
+            "Index %s trên %s đã tồn tại (tên %s) nhưng thiếu tuỳ chọn %s",
+            keys, collection.name, existing["name"], missing,
+        )
 
 
 class MongoStore:
@@ -41,10 +60,10 @@ class MongoStore:
         with self._lock:
             if self._indexes_ready:
                 return
-            self._users.create_index("username", unique=True)
-            self._users.create_index("email", unique=True)
-            self._otps.create_index("expires_at", expireAfterSeconds=0)
-            self._otps.create_index([("email", 1), ("purpose", 1)])
+            _ensure_index(self._users, [("username", 1)], unique=True)
+            _ensure_index(self._users, [("email", 1)], unique=True)
+            _ensure_index(self._otps, [("expires_at", 1)], expireAfterSeconds=0)
+            _ensure_index(self._otps, [("email", 1), ("purpose", 1)])
             self._indexes_ready = True
 
     def ping(self) -> bool:
