@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "q": "Fitness values are 2, 3 and 5. Under fitness-proportionate selection, what is the probability of selecting the second individual on one draw?",
+    "opts": {
+      "A": "0.50",
+      "B": "0.30",
+      "C": "0.20",
+      "D": "0.33"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 2,
+    "q": "A strict hill climber maximizes a score. The current score is 8 and the neighbours score 6, 8 and 7. What happens?",
+    "opts": {
+      "A": "It moves to 6",
+      "B": "It stops at the current state",
+      "C": "It moves to 7",
+      "D": "It moves to the other 8"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 3,
+    "q": "Which task is a regression problem?",
+    "opts": {
+      "A": "Predicting tomorrow’s electricity demand in kWh",
+      "B": "Grouping users by interests",
+      "C": "Choosing a move from four legal actions",
+      "D": "Labelling an email as spam or genuine"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 4,
+    "q": "Parents 1100 and 0011 exchange suffixes after bit 2. Which child takes the prefix of the first parent?",
+    "opts": {
+      "A": "0000",
+      "B": "1100",
+      "C": "1111",
+      "D": "1010"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 5,
+    "q": "An annealing search minimizes cost. A proposed move reduces cost from 14 to 11. How is it treated under the standard rule at positive temperature?",
+    "opts": {
+      "A": "Rejected with certainty",
+      "B": "Accepted only above T = 3",
+      "C": "Accepted with certainty",
+      "D": "Accepted with probability exp(−3/T)"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 6,
+    "q": "Which variant of Hill Climbing runs the search many times from different random starting points and keeps the best peak found?",
+    "opts": {
+      "A": "Random-restart hill climbing",
+      "B": "First-choice hill climbing",
+      "C": "Steepest-ascent hill climbing",
+      "D": "Exhaustive search"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 7,
+    "q": "In Simulated Annealing, what is the probability of accepting a worse move with energy increase ΔE > 0 at temperature T?",
+    "opts": {
+      "A": "ΔE × T",
+      "B": "exp(−ΔE / T)",
+      "C": "1 / (ΔE + T)",
+      "D": "Always 0 (worse moves are never accepted)"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 8,
+    "q": "Which type of Machine Learning learns by trial and error through rewards received from an environment?",
+    "opts": {
+      "A": "Supervised learning",
+      "B": "Unsupervised learning",
+      "C": "Reinforcement learning",
+      "D": "Content-based filtering"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 9,
+    "q": "In an optimization problem, what is the function f(x) that scores how good a candidate solution is (to be maximized or minimized)?",
+    "opts": {
+      "A": "Objective function",
+      "B": "Cooling schedule",
+      "C": "Hash function",
+      "D": "Tokenization function"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 10,
+    "q": "In Simulated Annealing, what does the temperature parameter T control during the search?",
+    "opts": {
+      "A": "The number of players taking turns in a game tree",
+      "B": "The size of the vocabulary in a language model",
+      "C": "The number of bits in a binary chromosome",
+      "D": "How willing the algorithm is to accept worse solutions"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 11,
+    "q": "Every chromosome in a population is identical. Which operation can introduce a bit value absent at a particular position?",
+    "opts": {
+      "A": "One-point crossover",
+      "B": "Elitism",
+      "C": "Tournament selection",
+      "D": "Bit-flip mutation"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 12,
+    "q": "A timetable is encoded as a list of room assignments. A move changes just one assignment. What is the neighbourhood of a timetable?",
+    "opts": {
+      "A": "All timetables reachable by one such change",
+      "B": "Only timetables with a lower cost",
+      "C": "Only the best timetable ever found",
+      "D": "All possible timetables regardless of changes"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 13,
+    "q": "In a Genetic Algorithm, what is the purpose of elitism?",
+    "opts": {
+      "A": "Deleting the fittest individuals after each generation",
+      "B": "Randomly flipping every bit in every chromosome",
+      "C": "Copying the best few individuals unchanged into the next generation",
+      "D": "Reducing the population size to a single candidate"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 14,
+    "q": "Which data split should be used to choose a learning rate before the final evaluation?",
+    "opts": {
+      "A": "Final test set",
+      "B": "Only the misclassified test cases",
+      "C": "Entire dataset including test cases",
+      "D": "Validation set"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 15,
+    "q": "A steepest-ascent search starts at score 4. Neighbours score 5, 9 and 6 in that order. Which score is selected?",
+    "opts": {
+      "A": "9",
+      "B": "5",
+      "C": "6",
+      "D": "4"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 16,
+    "q": "A shop groups customers by purchasing patterns without using predefined labels. Which task is this?",
+    "opts": {
+      "A": "Clustering",
+      "B": "Classification",
+      "C": "Reward prediction",
+      "D": "Regression"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 17,
+    "q": "Training accuracy rises from 90% to 99%, but validation accuracy falls from 86% to 74%. What does this suggest?",
+    "opts": {
+      "A": "Improved generalization",
+      "B": "Underfitting both sets equally",
+      "C": "Overfitting",
+      "D": "A guaranteed improvement on test data"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 18,
+    "q": "Which type of Machine Learning learns from labelled examples (inputs paired with known target outputs)?",
+    "opts": {
+      "A": "Unsupervised learning",
+      "B": "Supervised learning",
+      "C": "Reinforcement learning",
+      "D": "Exhaustive search"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 19,
+    "q": "In a Genetic Algorithm, what is a single complete candidate solution (such as the binary string 01101) called?",
+    "opts": {
+      "A": "A gene",
+      "B": "A generation",
+      "C": "A chromosome (individual)",
+      "D": "A fitness landscape"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 20,
+    "q": "A cooling schedule multiplies T by 0.8 after each round. Starting at 100, what is T after two rounds?",
+    "opts": {
+      "A": "40",
+      "B": "80",
+      "C": "60",
+      "D": "64"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 21,
+    "q": "Two move sequences reach the same game state. Which structure can store prior search results for reuse?",
+    "opts": {
+      "A": "Transposition table",
+      "B": "Random move generator",
+      "C": "Terminal utility scale",
+      "D": "Priority list of legal opening moves"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 22,
+    "q": "Which situation illustrates the horizon effect?",
+    "opts": {
+      "A": "The root has only one legal move",
+      "B": "Two moves have identical terminal payoffs",
+      "C": "Every branch ends before the depth limit",
+      "D": "A losing capture falls just beyond the search cutoff"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 23,
+    "q": "How does the final move chosen by Alpha–Beta pruning compare to the move chosen by plain Minimax?",
+    "opts": {
+      "A": "It is a rough approximation that often picks a weaker move",
+      "B": "It only works for games that use dice or hidden cards",
+      "C": "It is the exact same optimal move, found by skipping useless branches",
+      "D": "It always visits more nodes than plain Minimax"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 24,
+    "q": "Which game-search extension handles games with dice or random events (such as Backgammon) by adding chance nodes that compute expected values?",
+    "opts": {
+      "A": "Hill Climbing",
+      "B": "Expectiminimax",
+      "C": "Byte-Pair Encoding",
+      "D": "Matrix Factorization"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 25,
+    "q": "A full tree has four children at every internal node and leaves at depth 3. The root is at depth 0. How many leaves are there?",
+    "opts": {
+      "A": "12",
+      "B": "64",
+      "C": "16",
+      "D": "85"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 26,
+    "q": "What is the worst-case time complexity of plain Minimax on a game tree with branching factor b and depth m?",
+    "opts": {
+      "A": "O(b + m)",
+      "B": "O(b · m)",
+      "C": "O(log m)",
+      "D": "O(bm)"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 27,
+    "q": "Which technique extends game search beyond the fixed depth limit on volatile positions (such as captures or checks) to counter the horizon effect?",
+    "opts": {
+      "A": "Random-restart search",
+      "B": "Quiescence search",
+      "C": "Exhaustive search",
+      "D": "Roulette-wheel selection"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 28,
+    "q": "A MIN node inherits α = 5 and β = 9. Its first child returns 4. What should the search do next?",
+    "opts": {
+      "A": "Leave both bounds unchanged and continue",
+      "B": "Set α to 4 and continue",
+      "C": "Set β to 5 and restart from the root",
+      "D": "Set β to 4 and prune the remaining children"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 29,
+    "q": "In Monte Carlo Tree Search, which step updates visit counts along the path after a simulated game?",
+    "opts": {
+      "A": "Expansion",
+      "B": "Backpropagation",
+      "C": "Selection",
+      "D": "Simulation"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 30,
+    "q": "In Alpha–Beta pruning, when does the algorithm prune (stop exploring) the remaining children of a node?",
+    "opts": {
+      "A": "When α ≥ β",
+      "B": "When α = −∞",
+      "C": "When β = +∞",
+      "D": "After checking only one leaf in the whole tree"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 31,
+    "q": "A MIN node has terminal children with utilities 8, −2 and 5 for MAX. What value is backed up?",
+    "opts": {
+      "A": "5",
+      "B": "11",
+      "C": "8",
+      "D": "−2"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 32,
+    "q": "What does one ply represent in a game tree?",
+    "opts": {
+      "A": "One move by one player",
+      "B": "All legal moves at a node",
+      "C": "An entire game",
+      "D": "A move by each player"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 33,
+    "q": "At a MIN node, which ordering usually lets alpha–beta prune earlier?",
+    "opts": {
+      "A": "Highest estimated utilities for MAX first",
+      "B": "Moves in alphabetical order",
+      "C": "Lowest estimated utilities for MAX first",
+      "D": "Moves with the most descendants first"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 34,
+    "q": "What is a rollout in basic Monte Carlo Tree Search?",
+    "opts": {
+      "A": "Sorting all legal moves by name",
+      "B": "Removing all rarely visited nodes",
+      "C": "Playing forward under a policy to estimate an outcome",
+      "D": "Replacing a chance node by its maximum child"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 35,
+    "q": "A MAX node starts with α = 2 and β = 10. Its next child returns 7. What are the updated bounds?",
+    "opts": {
+      "A": "α = 7, β = 7",
+      "B": "α = 7, β = 10",
+      "C": "α = 2, β = 7",
+      "D": "α = 2, β = 10"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 36,
+    "q": "MAX can choose left or right. MIN then chooses between (3, 7) on the left or (2, 9) on the right. What is the root value?",
+    "opts": {
+      "A": "2",
+      "B": "3",
+      "C": "9",
+      "D": "7"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 37,
+    "q": "In the Minimax algorithm for two-player zero-sum games, what does the MAX player try to do at its turn?",
+    "opts": {
+      "A": "Pick the child node with the maximum value",
+      "B": "Pick the child node with the minimum value",
+      "C": "Choose a legal move completely at random",
+      "D": "Stop the game before reaching terminal states"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 38,
+    "q": "Which description fits a deterministic, perfect-information game?",
+    "opts": {
+      "A": "A die decides the effect of each move",
+      "B": "The rules change randomly after each turn",
+      "C": "Players see only their own cards",
+      "D": "Both players see the full state and each move has a fixed outcome"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 39,
+    "q": "A chance node returns 10 with probability 0.3 and 0 otherwise. What is its expected utility?",
+    "opts": {
+      "A": "10",
+      "B": "3",
+      "C": "7",
+      "D": "5"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 40,
+    "q": "A game is zero-sum. If one player receives a terminal utility of +6, what is the other player’s utility?",
+    "opts": {
+      "A": "+3",
+      "B": "−6",
+      "C": "+6",
+      "D": "0"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 41,
+    "q": "A tokenizer splits “replaying” into “re”, “play” and “ing”. How many token positions does the word occupy before special tokens are added?",
+    "opts": {
+      "A": "2",
+      "B": "3",
+      "C": "9",
+      "D": "1"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 42,
+    "q": "Which observation best illustrates the distributional hypothesis?",
+    "opts": {
+      "A": "Words that occur in similar contexts often have related meanings",
+      "B": "Longer words always have similar meanings",
+      "C": "Rare words always have opposite meanings",
+      "D": "Words with identical initial letters are synonyms"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 43,
+    "q": "Which pair of sentences most clearly tests whether a model distinguishes two senses of “bat”?",
+    "opts": {
+      "A": "“A bat flew out.” and “Two bats flew out.”",
+      "B": "“Bats sleep.” and “Bats fly.”",
+      "C": "“She swung the bat.” and “He held the bat.”",
+      "D": "“A bat flew out.” and “She swung the bat.”"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 44,
+    "q": "Which Word2Vec objective predicts surrounding words from a centre word?",
+    "opts": {
+      "A": "Masked sentence classification",
+      "B": "Next-sentence prediction",
+      "C": "Continuous bag of words",
+      "D": "Skip-gram"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 45,
+    "q": "How many trainable entries are in a 5,000-word embedding table with 100 dimensions per word?",
+    "opts": {
+      "A": "25,000,000",
+      "B": "500,000",
+      "C": "5,100",
+      "D": "50"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 46,
+    "q": "What can go wrong if a sentiment classifier removes “not” as a stop word from “not helpful”?",
+    "opts": {
+      "A": "The intended sentiment can be reversed",
+      "B": "The vocabulary must grow",
+      "C": "The sentence becomes a question",
+      "D": "The token count must double"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 47,
+    "q": "Two texts have identical unigram counts but different word order. How does a plain bag-of-words count model represent them?",
+    "opts": {
+      "A": "With one vector per sentence position",
+      "B": "With different vector lengths",
+      "C": "With opposite vectors",
+      "D": "With identical vectors"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 48,
+    "q": "What is the cosine similarity of (1, 0) and (0, 2)?",
+    "opts": {
+      "A": "1",
+      "B": "0",
+      "C": "−1",
+      "D": "2"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 49,
+    "q": "Which tokenization approach is used by modern Transformer models (such as BERT and GPT) to balance a compact vocabulary with handling rare or unseen words?",
+    "opts": {
+      "A": "Whitespace-only tokenization",
+      "B": "Character-only tokenization",
+      "C": "Paragraph-only tokenization",
+      "D": "Subword tokenization"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 50,
+    "q": "A batch contains sequences of length 5, 8 and 6. How many padding tokens in total are needed to match the longest sequence?",
+    "opts": {
+      "A": "5",
+      "B": "19",
+      "C": "3",
+      "D": "8"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 51,
+    "q": "After lowercasing and removing punctuation, which token sequence comes from “Run, RUN!” using whitespace splitting?",
+    "opts": {
+      "A": "[Run, RUN]",
+      "B": "[run, comma, run]",
+      "C": "[run]",
+      "D": "[run, run]"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 52,
+    "q": "Which famous vector arithmetic analogy demonstrates that word embeddings capture semantic relationships?",
+    "opts": {
+      "A": "vec(king) − vec(man) + vec(woman) ≈ vec(queen)",
+      "B": "vec(cat) + vec(car) ≈ vec(pizza)",
+      "C": "vec(good) − vec(bad) ≈ 0",
+      "D": "vec(word) × 0 ≈ vec(sentence)"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 53,
+    "q": "In the sentence “the cat sat on the mat”, how many tokens and how many distinct types (vocabulary size) are there?",
+    "opts": {
+      "A": "5 tokens and 6 types",
+      "B": "6 tokens and 6 types",
+      "C": "5 tokens and 5 types",
+      "D": "6 tokens and 5 types"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 54,
+    "q": "What happens to cosine similarity if a nonzero vector is multiplied by 3 while the other nonzero vector stays fixed?",
+    "opts": {
+      "A": "It changes sign",
+      "B": "It triples",
+      "C": "It is divided by 3",
+      "D": "It stays the same"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 55,
+    "q": "In standard frequency-based byte-pair encoding, which pair is merged at each training step?",
+    "opts": {
+      "A": "Two symbols furthest apart in a sentence",
+      "B": "The most frequent eligible adjacent pair",
+      "C": "Two randomly selected sentences",
+      "D": "The least frequent word pair"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 56,
+    "q": "What is the dot product of two different standard one-hot word vectors?",
+    "opts": {
+      "A": "2",
+      "B": "0",
+      "C": "1",
+      "D": "−1"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 57,
+    "q": "Which metric is most commonly used to measure how similar two word embedding vectors are based on the angle between them?",
+    "opts": {
+      "A": "Mean absolute error",
+      "B": "Cosine similarity",
+      "C": "Perplexity",
+      "D": "Branching factor"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 58,
+    "q": "Which preprocessing choice is most likely to erase the distinction between “US” and “us”?",
+    "opts": {
+      "A": "Splitting at spaces",
+      "B": "Right padding",
+      "C": "Adding a sequence separator",
+      "D": "Lowercasing"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 59,
+    "q": "What is the input to a standard continuous bag-of-words model predicting a missing centre word?",
+    "opts": {
+      "A": "Only the sentence length",
+      "B": "A class label for the document",
+      "C": "The surrounding context words",
+      "D": "Only the centre word"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 60,
+    "q": "A vocabulary has 12,000 entries. How many nonzero components occur in a standard one-hot vector for one known word?",
+    "opts": {
+      "A": "12,000",
+      "B": "2",
+      "C": "11,999",
+      "D": "1"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 61,
+    "q": "In a standard Transformer, what does the position-wise feed-forward layer do?",
+    "opts": {
+      "A": "Averages the sequence into one token",
+      "B": "Sorts tokens by attention score",
+      "C": "Generates a new vocabulary for each sentence",
+      "D": "Applies the same learned transformation separately at each position"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 62,
+    "q": "If a sequence doubles in length, how does the number of entries in a full self-attention score matrix change?",
+    "opts": {
+      "A": "It quadruples",
+      "B": "It doubles",
+      "C": "It increases eightfold",
+      "D": "It stays constant"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 63,
+    "q": "Which pretraining task asks a model to reconstruct hidden tokens using context on both sides?",
+    "opts": {
+      "A": "Left-to-right next-token prediction",
+      "B": "Masked language modelling",
+      "C": "Greedy decoding",
+      "D": "Document clustering"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 64,
+    "q": "Which operation turns a row of attention scores into nonnegative weights summing to one?",
+    "opts": {
+      "A": "Softmax",
+      "B": "Residual addition",
+      "C": "Elementwise squaring alone",
+      "D": "Matrix transpose"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 65,
+    "q": "Inside a Transformer decoder, why is masked self-attention used during text generation?",
+    "opts": {
+      "A": "To remove all positional encodings from the input",
+      "B": "To double the size of the model vocabulary",
+      "C": "To convert text strings into binary chromosomes",
+      "D": "To prevent a token from peeking at future tokens that come later"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 66,
+    "q": "Which metric measures how “surprised” a language model is by real text (where a lower value means a better model)?",
+    "opts": {
+      "A": "Cosine similarity",
+      "B": "Perplexity",
+      "C": "Learning rate",
+      "D": "Branching factor"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 67,
+    "q": "Beam search keeps a beam of width 4. What does this width limit at each step?",
+    "opts": {
+      "A": "The maximum vocabulary size",
+      "B": "The number of attention heads",
+      "C": "The number of input tokens",
+      "D": "The number of active partial sequences retained"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 68,
+    "q": "Three unmasked keys have equal attention scores. What weight does softmax assign to each?",
+    "opts": {
+      "A": "1/2",
+      "B": "1",
+      "C": "0",
+      "D": "1/3"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 69,
+    "q": "Which landmark 2017 paper introduced the Transformer architecture built entirely on attention with no recurrence?",
+    "opts": {
+      "A": "“Deep Learning for Board Games”",
+      "B": "“Neural Matrix Factorization”",
+      "C": "“Attention Is All You Need”",
+      "D": "“Greedy Search in Natural Language”"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 70,
+    "q": "In Transformer text generation, which decoding strategy always selects the single most likely next token at every step?",
+    "opts": {
+      "A": "Random sampling",
+      "B": "Top-p (nucleus) sampling",
+      "C": "Greedy decoding",
+      "D": "Beam search"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 71,
+    "q": "Which Transformer model family uses an encoder-only architecture and reads text bidirectionally to understand it?",
+    "opts": {
+      "A": "GPT",
+      "B": "T5",
+      "C": "AlphaZero",
+      "D": "BERT"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 72,
+    "q": "A query and a key have dot product 24. If the key dimension is 64, what is their scaled score before softmax?",
+    "opts": {
+      "A": "8",
+      "B": "24",
+      "C": "3",
+      "D": "0.375"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 73,
+    "q": "In standard encoder–decoder cross-attention, where do the keys and values come from?",
+    "opts": {
+      "A": "The final vocabulary probabilities",
+      "B": "Future target labels",
+      "C": "Encoder outputs",
+      "D": "Only the current decoder query"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 74,
+    "q": "Which action is an example of fine-tuning a pretrained Transformer?",
+    "opts": {
+      "A": "Adding a prompt without updating weights",
+      "B": "Changing only the decoding temperature",
+      "C": "Sorting reviews by length",
+      "D": "Updating its parameters on labelled reviews"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 75,
+    "q": "What distinguishes top-k sampling from unrestricted sampling?",
+    "opts": {
+      "A": "Only the k highest-probability tokens are eligible",
+      "B": "The model averages k training examples",
+      "C": "Only sequences of length k are allowed",
+      "D": "The same token must be chosen k times"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 76,
+    "q": "A self-attention head processes 12 tokens. What is the shape of its full token-to-token score matrix?",
+    "opts": {
+      "A": "12 × 12",
+      "B": "12 × 1",
+      "C": "24 × 12",
+      "D": "1 × 12"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 77,
+    "q": "A decoder has probabilities 0.50, 0.30, 0.15 and 0.05 in descending order. How many tokens are in the smallest top-p set for p = 0.75?",
+    "opts": {
+      "A": "3",
+      "B": "4",
+      "C": "1",
+      "D": "2"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 78,
+    "q": "What is the main purpose of a residual connection around a Transformer sublayer?",
+    "opts": {
+      "A": "Reduce the sequence length by half",
+      "B": "Provide a direct path for the input and gradients",
+      "C": "Remove all negative activations",
+      "D": "Hide future tokens"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 79,
+    "q": "In Scaled Dot-Product Attention, what are the three vectors created for every token?",
+    "opts": {
+      "A": "Query (Q), Key (K), and Value (V)",
+      "B": "Input, Hidden, and Output",
+      "C": "Precision, Recall, and F1",
+      "D": "Parent, Child, and Mutant"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 80,
+    "q": "Attention weights are 0.25 and 0.75. The corresponding scalar values are 4 and 8. What is the output?",
+    "opts": {
+      "A": "5",
+      "B": "12",
+      "C": "6",
+      "D": "7"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 81,
+    "q": "Which change most directly increases diversity in a list of ten nearly identical recommendations?",
+    "opts": {
+      "A": "Exclude every unfamiliar category",
+      "B": "Show the highest-ranked item ten times",
+      "C": "Re-rank to include relevant items from different categories",
+      "D": "Use only the last click as the user profile"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 82,
+    "q": "Why is a regularization term λ(‖p_u‖² + ‖q_i‖²) added to the Matrix Factorization objective function?",
+    "opts": {
+      "A": "To delete all observed ratings from the training set",
+      "B": "To increase the number of latent factors without limit",
+      "C": "To replace gradient descent with exhaustive search",
+      "D": "To penalize large factor values and prevent overfitting on sparse data"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 83,
+    "q": "A user vector is (2, 1) and an item vector is (1, 2). What is the predicted rating without biases?",
+    "opts": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "5"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 84,
+    "q": "Which recommendation is based on user–user collaborative filtering?",
+    "opts": {
+      "A": "A book with the same author as your last purchase, using author data alone",
+      "B": "The newest book in the shop",
+      "C": "A book liked by readers with rating histories similar to yours",
+      "D": "The same bestseller shown to everyone"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 85,
+    "q": "What does a positive user bias capture in a rating model?",
+    "opts": {
+      "A": "A preference for every new item",
+      "B": "A tendency to rate above the baseline",
+      "C": "A high number of missing ratings",
+      "D": "A guarantee of perfect predictions"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 86,
+    "q": "A system sometimes shows a promising but little-known item to learn how users respond. What is this strategy called?",
+    "opts": {
+      "A": "Pure exploitation",
+      "B": "Mean centring",
+      "C": "Exploration",
+      "D": "Rating normalization"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 87,
+    "q": "Which type of recommender system suggests items similar to those a user already liked by matching item features (such as genre, actors, or keywords)?",
+    "opts": {
+      "A": "User-based collaborative filtering",
+      "B": "Content-based filtering",
+      "C": "Matrix factorization",
+      "D": "Alpha–Beta pruning"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 88,
+    "q": "An item-based collaborative filter compares two songs. Which data should it use to estimate similarity?",
+    "opts": {
+      "A": "Listening patterns across users",
+      "B": "Only the song titles",
+      "C": "Only the audio frequencies",
+      "D": "Only the release dates"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 89,
+    "q": "In a real-world User–Item rating matrix (such as Netflix or Amazon), what is true about most cells in the matrix?",
+    "opts": {
+      "A": "Every user has rated almost every item",
+      "B": "Most cells are empty (the matrix is extremely sparse)",
+      "C": "All items have the exact same rating",
+      "D": "Cells store full movie video files instead of ratings"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 90,
+    "q": "A user has eight relevant items in the test set. Three appear in the top five. What is Recall@5?",
+    "opts": {
+      "A": "3/5",
+      "B": "5/8",
+      "C": "3/8",
+      "D": "8/5"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 91,
+    "q": "What is the “filter bubble” problem in recommendation systems?",
+    "opts": {
+      "A": "The recommender runs too slowly on large servers",
+      "B": "Users submit too many 5-star explicit ratings",
+      "C": "Over-personalization narrows recommendations so users only see very similar items",
+      "D": "The database loses its network connection during training"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 92,
+    "q": "A service has 100 users and 50 items. Only 250 distinct user–item pairs have ratings. What fraction of the matrix is observed?",
+    "opts": {
+      "A": "5%",
+      "B": "95%",
+      "C": "2.5%",
+      "D": "25%"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 93,
+    "q": "The global mean is 3.0, user bias is +0.4, item bias is −0.2 and the interaction term is +0.5. What is the prediction?",
+    "opts": {
+      "A": "3.7",
+      "B": "4.1",
+      "C": "2.7",
+      "D": "3.2"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 94,
+    "q": "In Matrix Factorization (without biases), how is the predicted rating r̂(u, i) computed from a user factor vector p_u and an item factor vector q_i?",
+    "opts": {
+      "A": "By subtracting the two vectors",
+      "B": "By sorting the user IDs in ascending order",
+      "C": "By taking their dot product (p_u · q_i)",
+      "D": "By averaging all empty cells in the matrix"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 95,
+    "q": "A model represents 800 users and 200 items with 10 factors each. How many factor entries are stored, excluding biases?",
+    "opts": {
+      "A": "1,000",
+      "B": "160,000",
+      "C": "8,000",
+      "D": "10,000"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 96,
+    "q": "Why is an unrated film usually not treated as a zero-star rating?",
+    "opts": {
+      "A": "All missing ratings are positive",
+      "B": "The film must have been removed",
+      "C": "The user may never have seen it",
+      "D": "The user must have disliked it"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 97,
+    "q": "Of ten recommended articles, four are relevant. What is Precision@10?",
+    "opts": {
+      "A": "0.40",
+      "B": "0.04",
+      "C": "0.60",
+      "D": "2.50"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 98,
+    "q": "A new film has genre and cast information but no ratings. Which approach can immediately match it to an existing user’s feature profile?",
+    "opts": {
+      "A": "Counting users who rated it five stars",
+      "B": "Co-rating similarity only",
+      "C": "Content-based matching",
+      "D": "Ranking by the film’s mean user rating"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 99,
+    "q": "Two rating prediction errors are −2 and +2. What is the RMSE?",
+    "opts": {
+      "A": "1",
+      "B": "2",
+      "C": "0",
+      "D": "4"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 100,
+    "q": "Which of the following is an example of explicit user feedback in a recommendation system?",
+    "opts": {
+      "A": "Giving a movie a 5-star rating",
+      "B": "Time spent watching a video",
+      "C": "Clicking on a product link",
+      "D": "Skipping a song after 5 seconds"
+    },
+    "ans": "A",
+    "type": "mcq"
+  }
+]
