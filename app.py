@@ -50,7 +50,7 @@ app.config.update(
     SESSION_COOKIE_SAMESITE="Lax",
     SESSION_COOKIE_SECURE=env_bool("SESSION_COOKIE_SECURE", not DEBUG),
     PERMANENT_SESSION_LIFETIME=timedelta(days=env_int("SESSION_LIFETIME_DAYS", 7)),
-    QUIZ_DATA_DIR=Path(env_str("QUIZ_DATA_DIR") or PROJECT_ROOT / "data" / "quizzes"),
+    QUIZ_DATA_DIR=Path(env_str("QUIZ_DATA_DIR") or PROJECT_ROOT / "static" / "data"),
 )
 if env_bool("TRUST_PROXY"):
     app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
