@@ -199,6 +199,22 @@ class TestQuizRoutes(AppTestCase):
         result = self.client.post("/submit/is385", json={"1": "B", "2": "B"}).get_json()
         self.assertEqual((result["correct"], result["total"], result["score"]), (1, 2, 50))
 
+    def test_check_answer(self):
+        correct = self.client.post("/api/quiz/is385/check", json={"id": 1, "answer": "B"}).get_json()
+        self.assertEqual((correct["correct"], correct["answer"]), (True, ["B"]))
+        wrong = self.client.post("/api/quiz/is385/check", json={"id": "2", "answer": "B"}).get_json()
+        self.assertEqual((wrong["correct"], wrong["answer"]), (False, ["A"]))
+
+    def test_check_answer_errors(self):
+        self.assertEqual(self.client.post("/api/quiz/is385/check", json={"id": 99, "answer": "A"}).status_code, 404)
+        self.assertEqual(self.client.post("/api/quiz/is385/check", json=["A"]).status_code, 400)
+        self.assertEqual(app_module.app.test_client().post("/api/quiz/is385/check", json={"id": 1}).status_code, 401)
+
+    def test_quiz_page_exposes_check_url(self):
+        html = self.client.get("/quiz/is385").get_data(as_text=True)
+        self.assertIn('"/api/quiz/is385/check"', html)
+        self.assertIn('"/api/quiz/is385/questions"', html)
+
     def test_submit_invalid_payload(self):
         self.assertEqual(self.client.post("/submit/is385", json=5).status_code, 400)
         self.assertEqual(self.client.post("/submit/is385", data="x").status_code, 400)

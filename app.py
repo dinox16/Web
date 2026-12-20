@@ -28,6 +28,7 @@ LOGIN_LIMIT = "10 per minute;50 per hour"
 OTP_SEND_LIMIT = "5 per minute;20 per hour"
 OTP_VERIFY_LIMIT = "10 per minute;60 per hour"
 SUBMIT_LIMIT = "30 per minute"
+CHECK_LIMIT = "120 per minute"
 CHATBOT_LIMIT = "20 per minute"
 
 DEBUG = env_bool("FLASK_DEBUG")
@@ -50,7 +51,7 @@ app.config.update(
     SESSION_COOKIE_SAMESITE="Lax",
     SESSION_COOKIE_SECURE=env_bool("SESSION_COOKIE_SECURE", not DEBUG),
     PERMANENT_SESSION_LIFETIME=timedelta(days=env_int("SESSION_LIFETIME_DAYS", 7)),
-    QUIZ_DATA_DIR=Path(env_str("QUIZ_DATA_DIR") or PROJECT_ROOT / "static" / "data"),
+    QUIZ_DATA_DIR=Path(env_str("QUIZ_DATA_DIR") or PROJECT_ROOT / "data" / "quizzes"),
 )
 if env_bool("TRUST_PROXY"):
     app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
@@ -176,6 +177,7 @@ def quiz_dashboard(subject_slug):
         subject_slug=subject_slug,
         subject_icon=subject.get("icon", "fa-solid fa-book"),
         json_url=url_for("quiz_questions", subject_slug=subject_slug),
+        check_url=url_for("check_quiz_answer", subject_slug=subject_slug),
         submit_url=url_for("submit_quiz", subject_slug=subject_slug),
     )
 
@@ -191,6 +193,20 @@ def chatbot_page(subject_slug=None):
 @login_required
 def quiz_questions(subject_slug):
     return jsonify(quiz.public_questions(_questions_or_404(subject_slug)))
+
+
+@app.post("/api/quiz/<subject_slug>/check")
+@limiter.limit(CHECK_LIMIT)
+@login_required
+def check_quiz_answer(subject_slug):
+    questions = _questions_or_404(subject_slug)
+    data = request.get_json(silent=True)
+    if not isinstance(data, dict):
+        return _json_error("Dữ liệu không hợp lệ.", 400)
+    question = quiz.find_question(questions, data.get("id"))
+    if question is None:
+        return _json_error("Không tìm thấy câu hỏi.", 404)
+    return jsonify(quiz.check_answer(question, data.get("answer")))
 
 
 @app.post("/submit/<subject_slug>")

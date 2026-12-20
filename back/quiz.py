@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any, Iterable, Optional
 
 OPTION_KEYS = ("A", "B", "C", "D")
-PRIVATE_FIELDS = frozenset({"ans", "answer", "a", "keywords", "note"})
+PRIVATE_FIELDS = frozenset({"ans", "answer", "a", "keywords", "keyword", "note"})
 KEYWORD_PASS_RATIO = 0.8
 
 Question = dict[str, Any]
@@ -37,11 +37,28 @@ def _read_questions(path: str, modified: int) -> list[Question]:
 
 
 def public_questions(questions: Iterable[Question]) -> list[Question]:
-    return [{k: v for k, v in q.items() if k not in PRIVATE_FIELDS} for q in questions]
+    return [_public(q) for q in questions]
+
+
+def _public(question: Question) -> Question:
+    public = {k: v for k, v in question.items() if k not in PRIVATE_FIELDS}
+    if question.get("type", "mcq") == "mcq":
+        public["multi"] = len(answer_set(expected_answer(question))) > 1
+    return public
 
 
 def expected_answer(question: Question) -> Any:
     return question.get("ans", question.get("answer", question.get("a")))
+
+
+def options(question: Question) -> dict[str, Any]:
+    opts = question.get("opts", question.get("op"))
+    return opts if isinstance(opts, dict) else {}
+
+
+def find_question(questions: Iterable[Question], question_id: Any) -> Optional[Question]:
+    key = str(question_id)
+    return next((q for q in questions if str(q.get("id")) == key), None)
 
 
 def parse_submission(payload: Any, questions: list[Question]) -> list[Any]:
@@ -70,7 +87,8 @@ def normalize_text(text: Any) -> str:
 
 
 def _keywords(question: Question) -> list[str]:
-    return [str(k) for k in question.get("keywords") or [] if normalize_text(k)]
+    raw = question.get("keywords") or question.get("keyword") or []
+    return [str(k) for k in raw if normalize_text(k)]
 
 
 def _keywords_match(answer: Any, keywords: list[str]) -> bool:
@@ -79,34 +97,37 @@ def _keywords_match(answer: Any, keywords: list[str]) -> bool:
     return hits / len(keywords) >= KEYWORD_PASS_RATIO
 
 
-def _evaluate(question: Question, given: Any) -> tuple[Optional[bool], str]:
+def _evaluate(question: Question, given: Any) -> tuple[Optional[bool], list[str]]:
     qtype = question.get("type", "mcq")
     if qtype == "mcq":
         expected = answer_set(expected_answer(question))
         if not expected:
-            return None, "---"
-        return answer_set(given) == expected, ", ".join(sorted(expected))
+            return None, []
+        return answer_set(given) == expected, sorted(expected)
     if qtype == "short":
         keywords = _keywords(question)
         if not keywords:
-            return None, "---"
-        return _keywords_match(given, keywords), ", ".join(keywords)
-    return None, "---"
+            return None, []
+        return _keywords_match(given, keywords), keywords
+    return None, []
+
+
+def check_answer(question: Question, given: Any) -> dict[str, Any]:
+    correct, expected = _evaluate(question, given)
+    return {
+        "id": question.get("id"),
+        "question": question.get("q", question.get("question", "")),
+        "user_answer": given,
+        "answer": expected,
+        "expected": ", ".join(expected) or "---",
+        "correct": bool(correct),
+        "graded": correct is not None,
+        "note": question.get("note", ""),
+    }
 
 
 def grade(questions: list[Question], answers: list[Any]) -> dict[str, Any]:
-    details = []
-    for question, given in zip(questions, answers):
-        correct, expected = _evaluate(question, given)
-        details.append({
-            "id": question.get("id"),
-            "question": question.get("q", question.get("question", "")),
-            "user_answer": given,
-            "expected": expected,
-            "correct": bool(correct),
-            "graded": correct is not None,
-            "note": question.get("note", ""),
-        })
+    details = [check_answer(question, given) for question, given in zip(questions, answers)]
 
     graded = [d for d in details if d["graded"]]
     correct_count = sum(1 for d in graded if d["correct"])
@@ -125,7 +146,7 @@ def validate_questions(questions: Any) -> list[str]:
         return ["File phải là một danh sách câu hỏi."]
 
     issues: list[str] = []
-    seen_ids: set[Any] = set()
+    seen_ids: set[str] = set()
     seen_texts: dict[str, Any] = {}
     for index, question in enumerate(questions, start=1):
         if not isinstance(question, dict):
@@ -133,9 +154,9 @@ def validate_questions(questions: Any) -> list[str]:
             continue
         qid = question.get("id")
         label = f"Câu {qid}"
-        if not isinstance(qid, int) or qid in seen_ids:
-            issues.append(f"{label}: id phải là số nguyên và không trùng.")
-        seen_ids.add(qid)
+        if not re.fullmatch(r"\d+", str(qid)) or str(qid) in seen_ids:
+            issues.append(f"{label}: id phải là số và không trùng.")
+        seen_ids.add(str(qid))
 
         text = str(question.get("q", "")).strip()
         if not text:
@@ -157,14 +178,13 @@ def validate_questions(questions: Any) -> list[str]:
 
 
 def _fingerprint(question: Question) -> str:
-    opts = question.get("opts") if isinstance(question.get("opts"), dict) else {}
-    options = sorted(normalize_text(v) for v in opts.values() if normalize_text(v))
-    return "|".join([normalize_text(question.get("q", "")), *options])
+    choices = sorted(normalize_text(v) for v in options(question).values() if normalize_text(v))
+    return "|".join([normalize_text(question.get("q", "")), *choices])
 
 
 def _mcq_problems(question: Question) -> list[str]:
-    opts = question.get("opts")
-    if not isinstance(opts, dict):
+    opts = options(question)
+    if not opts:
         return ["thiếu opts."]
 
     problems = []

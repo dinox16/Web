@@ -658,3 +658,18 @@ body.quiz-page .option.selected {
     .nav-btn { padding: 9px 14px; font-size: .88rem; }
     .navigation { flex-wrap: wrap; }
 }
+
+.answer-note {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--primary-50);
+    border: 1px solid var(--border);
+    color: var(--text);
+    line-height: 1.5;
+}
+.answer-note i { color: var(--primary); margin-right: 6px; }
+.answer-note.is-correct { background: var(--success-bg); border-color: var(--success); }
+.answer-note.is-correct i { color: var(--success); }
+.answer-note.is-incorrect { background: var(--danger-bg); border-color: var(--danger); }
+.answer-note.is-incorrect i { color: var(--danger); }

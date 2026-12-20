@@ -3,6 +3,8 @@ import unittest
 from back.quiz import (
     InvalidSubmission,
     answer_set,
+    check_answer,
+    find_question,
     grade,
     normalize_text,
     parse_submission,
@@ -52,6 +54,34 @@ class TestQuiz(unittest.TestCase):
         for payload in (None, 5, "A"):
             with self.assertRaises(InvalidSubmission):
                 parse_submission(payload, QUESTIONS)
+
+    def test_public_questions_flag_multi_answer(self):
+        public = {q["id"]: q for q in public_questions(QUESTIONS)}
+        self.assertFalse(public[1]["multi"])
+        self.assertTrue(public[2]["multi"])
+        self.assertNotIn("multi", public[4])
+
+    def test_check_answer(self):
+        result = check_answer(QUESTIONS[1], ["C", "A"])
+        self.assertTrue(result["correct"])
+        self.assertEqual(result["answer"], ["A", "C"])
+        self.assertEqual(result["expected"], "A, C")
+        self.assertFalse(check_answer(QUESTIONS[0], "B")["correct"])
+        self.assertEqual(check_answer(QUESTIONS[0], "A")["note"], "vì a")
+        self.assertFalse(check_answer(QUESTIONS[2], "A")["graded"])
+
+    def test_legacy_field_names(self):
+        legacy = [
+            {"id": "7", "q": "Q", "op": {"A": "x", "B": "y"}, "a": "B", "type": "mcq"},
+            {"id": 8, "q": "S", "type": "short", "keyword": ["cơ sở", "động lực"]},
+        ]
+        self.assertIs(find_question(legacy, 7), legacy[0])
+        self.assertIs(find_question(legacy, "8"), legacy[1])
+        self.assertIsNone(find_question(legacy, 9))
+        self.assertTrue(check_answer(legacy[0], "b")["correct"])
+        self.assertTrue(check_answer(legacy[1], "là cơ sở và động lực")["correct"])
+        self.assertNotIn("keyword", public_questions(legacy)[1])
+        self.assertEqual(validate_questions(legacy), [])
 
     def test_validate_questions(self):
         issues = validate_questions(QUESTIONS + [

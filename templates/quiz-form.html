@@ -94,10 +94,11 @@
     </div>
 
     <script>
-        const QUESTIONS_URL = "{{ json_url }}";
-        const SUBMIT_URL    = "{{ submit_url }}";
-        const DASHBOARD_URL = "{{ url_for('dashboard') }}";
-        const CHATBOT_URL   = "{{ url_for('chatbot_page', subject_slug=subject_slug) }}";
+        const QUESTIONS_URL = {{ json_url|tojson }};
+        const CHECK_URL     = {{ check_url|tojson }};
+        const SUBMIT_URL    = {{ submit_url|tojson }};
+        const DASHBOARD_URL = {{ url_for('dashboard')|tojson }};
+        const CHATBOT_URL   = {{ url_for('chatbot_page', subject_slug=subject_slug)|tojson }};
     </script>
     <script src="{{ url_for('static', filename='aptx.js') }}"></script>
 </body>
