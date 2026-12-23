@@ -1542,7 +1542,10 @@
       "/static/pic/cs252q124(1).png",
       "/static/pic/cs252q124(2).png"
     ],
-       "img": ["/static/pic/cs252q124(1).png","/static/pic/cs252q124(2).png"]
+    "img": [
+      "/static/pic/cs252q124(1).png",
+      "/static/pic/cs252q124(2).png"
+    ]
   },
   {
     "id": 125,
@@ -1639,5 +1642,2153 @@
       "/static/pic/cs252q130.png"
     ],
     "img": "/static/pic/cs252q130.png"
+  },
+  {
+    "id": 131,
+    "q": "Hệ thống máy tính được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Một thiết bị chỉ dùng để lưu trữ dữ liệu trong thời gian dài",
+      "B": "Sự kết hợp giữa phần cứng và phần mềm để xử lý thông tin",
+      "C": "Một chương trình giúp người dùng soạn thảo và trình chiếu",
+      "D": "Một bộ phận vật lý chuyên thực hiện các phép tính số học"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 132,
+    "q": "CPU thường được ví như “bộ não” của máy tính vì lý do nào?",
+    "opts": {
+      "A": "Nó lưu trữ toàn bộ dữ liệu lâu dài của người dùng",
+      "B": "Nó hiển thị hình ảnh và âm thanh ra thiết bị ngoài",
+      "C": "Nó thay thế hoàn toàn vai trò của hệ điều hành",
+      "D": "Nó xử lý lệnh và điều phối hoạt động của hệ thống"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 133,
+    "q": "Thiết bị nào sau đây là thiết bị nhập dữ liệu?",
+    "opts": {
+      "A": "Màn hình",
+      "B": "Máy in",
+      "C": "Loa",
+      "D": "Bàn phím"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 134,
+    "q": "Thiết bị nào sau đây là thiết bị xuất dữ liệu?",
+    "opts": {
+      "A": "Màn hình",
+      "B": "Chuột",
+      "C": "Bàn phím",
+      "D": "Máy quét"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 135,
+    "q": "Ví dụ nào sau đây là hệ điều hành?",
+    "opts": {
+      "A": "Android",
+      "B": "Microsoft Word",
+      "C": "Google Chrome",
+      "D": "Adobe Photoshop"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 136,
+    "q": "Firmware được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Thiết bị vật lý dùng để nhập dữ liệu vào hệ thống máy tính",
+      "B": "Phần mềm cố định trong thiết bị, hỗ trợ điều khiển phần cứng",
+      "C": "Ứng dụng văn phòng dùng để tạo tài liệu và bảng biểu",
+      "D": "Bộ nhớ tạm thời bị mất dữ liệu khi máy tính tắt nguồn"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 137,
+    "q": "BIOS/UEFI trong máy tính là ví dụ của thành phần nào?",
+    "opts": {
+      "A": "Phần mềm ứng dụng",
+      "B": "Thiết bị nhập",
+      "C": "Firmware",
+      "D": "Bộ nhớ RAM"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 138,
+    "q": "Mối quan hệ nào sau đây phù hợp nhất trong hệ thống máy tính?",
+    "opts": {
+      "A": "Ứng dụng thay thế hệ điều hành để điều khiển toàn bộ phần cứng",
+      "B": "Phần cứng luôn hoạt động độc lập mà không cần chương trình nào",
+      "C": "Firmware là thiết bị nhập dữ liệu trực tiếp từ người dùng",
+      "D": "Người dùng sử dụng ứng dụng, ứng dụng chạy trên hệ điều hành"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 139,
+    "q": "Điểm cốt lõi của nguyên lý stored-program là gì?",
+    "opts": {
+      "A": "CPU chỉ xử lý dữ liệu được nhập từ thiết bị ngoại vi",
+      "B": "Lệnh và dữ liệu được lưu trong cùng bộ nhớ",
+      "C": "Mỗi chương trình cần một cấu hình phần cứng riêng",
+      "D": "Bộ nhớ chỉ dùng để lưu kết quả sau xử lý"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 140,
+    "q": "Trước khi có nguyên lý stored-program, việc “lập trình” máy tính thường được thực hiện bằng cách nào?",
+    "opts": {
+      "A": "Thay đổi mã nguồn rồi biên dịch lại chương trình",
+      "B": "Cài đặt hệ điều hành mới cho từng bài toán",
+      "C": "Cắm lại dây nối hoặc thiết lập công tắc",
+      "D": "Sao chép chương trình vào bộ nhớ chính"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 141,
+    "q": "Vì sao stored-program được xem là bước ngoặt quan trọng?",
+    "opts": {
+      "A": "Vì chương trình có thể thay đổi mà không cần đổi phần cứng",
+      "B": "Vì CPU không cần đọc lệnh từ bộ nhớ khi chạy chương trình",
+      "C": "Vì mọi thiết bị ngoại vi đều được thay bằng phần mềm",
+      "D": "Vì bộ nhớ không còn cần lưu dữ liệu trong quá trình xử lý"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 142,
+    "q": "Kiến trúc Von Neumann gồm các thành phần chính nào?",
+    "opts": {
+      "A": "CPU, cache, driver và thiết bị lưu trữ ngoài",
+      "B": "Kernel, hệ điều hành, ứng dụng và firmware",
+      "C": "ALU, CU, thanh ghi và bộ điều phối bus",
+      "D": "CPU, bộ nhớ, thiết bị vào và thiết bị ra"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 143,
+    "q": "Trong kiến trúc Von Neumann, bộ nhớ có vai trò nào?",
+    "opts": {
+      "A": "Chỉ lưu dữ liệu, còn lệnh được lưu ở thiết bị I/O",
+      "B": "Lưu cả lệnh chương trình và dữ liệu cần xử lý",
+      "C": "Chỉ lưu kết quả sau khi CPU hoàn tất xử lý",
+      "D": "Thay thế CPU trong việc điều khiển hệ thống"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 144,
+    "q": "Chu trình lệnh cơ bản của CPU thường diễn ra theo thứ tự nào?",
+    "opts": {
+      "A": "Decode – Fetch – Execute",
+      "B": "Execute – Fetch – Decode",
+      "C": "Fetch – Decode – Execute",
+      "D": "Fetch – Execute – Decode"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 145,
+    "q": "Trong chu trình lệnh, giai đoạn Fetch có ý nghĩa gì?",
+    "opts": {
+      "A": "CPU đọc lệnh cần thực hiện từ bộ nhớ",
+      "B": "CPU phân tích ý nghĩa của lệnh vừa nhận",
+      "C": "CPU ghi kết quả cuối cùng ra thiết bị xuất",
+      "D": "CPU cấp quyền sử dụng bus cho thiết bị khác"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 146,
+    "q": "Nút cổ chai Von Neumann xuất hiện chủ yếu do nguyên nhân nào?",
+    "opts": {
+      "A": "CPU và thiết bị nhập luôn dùng hai bộ nhớ riêng",
+      "B": "Hệ điều hành không cho phép CPU truy cập bộ nhớ",
+      "C": "Thiết bị I/O có tốc độ cao hơn bộ nhớ chính",
+      "D": "CPU phải chia sẻ đường truyền đến bộ nhớ"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 147,
+    "q": "Hệ quả nào thường gặp khi xảy ra nút cổ chai Von Neumann?",
+    "opts": {
+      "A": "CPU có thể phải chờ dữ liệu từ bộ nhớ",
+      "B": "Bộ nhớ không còn lưu được chương trình",
+      "C": "Thiết bị xuất không thể hiển thị dữ liệu",
+      "D": "Phần mềm bị chuyển thành cấu hình phần cứng"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 148,
+    "q": "Giải pháp nào giúp giảm việc CPU phải truy cập bộ nhớ chính quá thường xuyên?",
+    "opts": {
+      "A": "Thiết bị nhập",
+      "B": "Bộ nhớ cache",
+      "C": "Bus địa chỉ",
+      "D": "Màn hình xuất"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 149,
+    "q": "Điểm khác biệt chính giữa kiến trúc Harvard và Von Neumann là gì?",
+    "opts": {
+      "A": "Harvard không dùng CPU, còn Von Neumann có CPU",
+      "B": "Harvard chỉ dùng cho máy tính cá nhân đa dụng",
+      "C": "Harvard tách bộ nhớ lệnh và bộ nhớ dữ liệu",
+      "D": "Harvard không cần thiết bị vào và thiết bị ra"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 150,
+    "q": "Nhược điểm nào phù hợp với kiến trúc Harvard?",
+    "opts": {
+      "A": "Không thể dùng cho bất kỳ hệ thống nhúng nào",
+      "B": "Thiết kế phức tạp hơn và chi phí cao hơn",
+      "C": "Không cho phép CPU truy cập bộ nhớ dữ liệu",
+      "D": "Luôn có hiệu năng thấp hơn Von Neumann"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 151,
+    "q": "Trong CPU hiện đại, “Harvard cải tiến” thường được hiểu như thế nào?",
+    "opts": {
+      "A": "Lệnh và dữ liệu dùng chung cache nhưng tách bộ nhớ chính",
+      "B": "Lệnh và dữ liệu tách cache nhưng vẫn dùng chung bộ nhớ chính",
+      "C": "CPU bỏ hoàn toàn cache để truy cập trực tiếp vào RAM",
+      "D": "Thiết bị I/O lưu lệnh còn RAM chỉ lưu dữ liệu người dùng"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 152,
+    "q": "Hệ thống bus trong máy tính có vai trò tổng quát nào?",
+    "opts": {
+      "A": "Kết nối các thành phần để trao đổi thông tin",
+      "B": "Lưu trữ chương trình thay cho bộ nhớ chính",
+      "C": "Giải mã toàn bộ lệnh trước khi CPU xử lý",
+      "D": "Biến phần mềm thành tín hiệu xuất màn hình"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 153,
+    "q": "Bus dữ liệu chủ yếu dùng để làm gì?",
+    "opts": {
+      "A": "Xác định ô nhớ hoặc cổng I/O cần truy cập",
+      "B": "Truyền tín hiệu điều khiển đọc, ghi hoặc ngắt",
+      "C": "Truyền dữ liệu giữa CPU, bộ nhớ và thiết bị I/O",
+      "D": "Cấp quyền sử dụng bus cho các thiết bị ngoại vi"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 154,
+    "q": "Bus địa chỉ có đặc điểm nào sau đây?",
+    "opts": {
+      "A": "Thường truyền địa chỉ từ CPU đến bộ nhớ hoặc I/O",
+      "B": "Chủ yếu truyền dữ liệu theo cả hai chiều giữa thiết bị",
+      "C": "Chỉ dùng để phát tín hiệu clock cho toàn hệ thống",
+      "D": "Luôn thay thế bus dữ liệu trong chu kỳ ghi dữ liệu"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 155,
+    "q": "Bus điều khiển dùng để truyền loại thông tin nào?",
+    "opts": {
+      "A": "Nội dung dữ liệu mà CPU cần đọc hoặc ghi",
+      "B": "Tín hiệu như đọc, ghi, ngắt, clock hoặc reset",
+      "C": "Địa chỉ chính xác của ô nhớ cần truy cập",
+      "D": "Tệp chương trình từ ổ cứng vào bộ nhớ RAM"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 156,
+    "q": "Nếu nhiều thiết bị cùng muốn sử dụng bus tại một thời điểm, hệ thống cần thành phần nào để phân quyền?",
+    "opts": {
+      "A": "Program Counter",
+      "B": "Bộ nhớ cache",
+      "C": "Bus Arbiter",
+      "D": "Address Bus"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 157,
+    "q": "Vì sao máy tính cần hệ thống phân cấp bộ nhớ?",
+    "opts": {
+      "A": "Vì mọi loại bộ nhớ đều có cùng tốc độ và chi phí",
+      "B": "Vì CPU chỉ có thể làm việc với bộ nhớ ngoài",
+      "C": "Vì cần cân bằng giữa tốc độ, dung lượng và chi phí",
+      "D": "Vì RAM và SSD luôn có cùng vai trò trong hệ thống"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 158,
+    "q": "Trong phân cấp bộ nhớ, thành phần nào thường nằm gần CPU nhất?",
+    "opts": {
+      "A": "Thanh ghi",
+      "B": "Ổ cứng HDD",
+      "C": "Đĩa quang",
+      "D": "Bộ nhớ USB"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 159,
+    "q": "Khi đi từ đỉnh xuống đáy tháp phân cấp bộ nhớ, xu hướng nào thường đúng?",
+    "opts": {
+      "A": "Tốc độ tăng, dung lượng giảm, chi phí mỗi bit tăng",
+      "B": "Tốc độ giảm, dung lượng tăng, chi phí mỗi bit giảm",
+      "C": "Tốc độ giữ nguyên, dung lượng tăng, chi phí không đổi",
+      "D": "Tốc độ giảm, dung lượng giảm, chi phí mỗi bit tăng"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 160,
+    "q": "Đặc điểm nào sau đây đúng với RAM?",
+    "opts": {
+      "A": "Không mất dữ liệu khi máy tính bị tắt nguồn",
+      "B": "Chỉ đọc dữ liệu và không cho phép ghi dữ liệu",
+      "C": "Lưu tạm chương trình và dữ liệu đang sử dụng",
+      "D": "Chủ yếu dùng để lưu firmware của máy tính"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 161,
+    "q": "Điểm khác biệt cơ bản giữa DRAM và SRAM là gì?",
+    "opts": {
+      "A": "DRAM nhanh hơn SRAM nhưng chỉ dùng làm cache",
+      "B": "SRAM cần refresh, còn DRAM không cần refresh",
+      "C": "DRAM thường dùng làm ROM, SRAM dùng làm SSD",
+      "D": "SRAM nhanh hơn, đắt hơn và thường dùng làm cache"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 162,
+    "q": "Vì sao DRAM thường được dùng làm RAM chính?",
+    "opts": {
+      "A": "Vì DRAM có dung lượng lớn và chi phí thấp hơn SRAM",
+      "B": "Vì DRAM không cần nguồn điện để duy trì dữ liệu",
+      "C": "Vì DRAM có tốc độ cao nhất trong mọi loại bộ nhớ",
+      "D": "Vì DRAM chỉ cho phép đọc và không cho phép ghi"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 163,
+    "q": "Đặc điểm nào đúng với ROM?",
+    "opts": {
+      "A": "Lưu dữ liệu tạm thời cho ứng dụng đang chạy",
+      "B": "Chủ yếu dùng để lưu chương trình khởi động",
+      "C": "Có tốc độ cao hơn cache trong mọi trường hợp",
+      "D": "Mất dữ liệu ngay khi hệ thống bị tắt nguồn"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 164,
+    "q": "BIOS hoặc UEFI thường được lưu trong loại bộ nhớ nào?",
+    "opts": {
+      "A": "RAM",
+      "B": "Cache",
+      "C": "ROM hoặc Flash",
+      "D": "Thanh ghi CPU"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 165,
+    "q": "Cache giúp tăng hiệu năng CPU chủ yếu bằng cách nào?",
+    "opts": {
+      "A": "Tăng dung lượng lưu trữ lâu dài cho hệ thống",
+      "B": "Thay thế hoàn toàn RAM trong máy tính cá nhân",
+      "C": "Lưu dữ liệu thường dùng để giảm truy cập RAM",
+      "D": "Ghi trực tiếp dữ liệu người dùng xuống ổ cứng"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 166,
+    "q": "Nếu CPU cần dữ liệu và dữ liệu đó đã có trong cache, trường hợp này gọi là gì?",
+    "opts": {
+      "A": "Cache Hit",
+      "B": "Cache Miss",
+      "C": "Miss Penalty",
+      "D": "Virtual Memory"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 167,
+    "q": "Nếu dữ liệu CPU cần không có trong cache, hệ thống thường phải làm gì?",
+    "opts": {
+      "A": "Xóa toàn bộ dữ liệu trong ROM để tạo chỗ trống",
+      "B": "Nạp dữ liệu từ RAM hoặc cấp bộ nhớ thấp hơn",
+      "C": "Chuyển CPU sang chế độ chỉ đọc trong thời gian ngắn",
+      "D": "Dừng chương trình vì cache không thể được cập nhật"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 168,
+    "q": "Bộ nhớ ngoài khác RAM chủ yếu ở điểm nào?",
+    "opts": {
+      "A": "Bộ nhớ ngoài chỉ hoạt động khi CPU đang tính toán",
+      "B": "Bộ nhớ ngoài lưu lâu dài nhưng truy cập chậm hơn RAM",
+      "C": "Bộ nhớ ngoài có tốc độ cao hơn cache và thanh ghi",
+      "D": "Bộ nhớ ngoài mất dữ liệu ngay khi máy tính tắt nguồn"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 169,
+    "q": "HDD có độ trễ cao hơn SSD chủ yếu vì lý do nào?",
+    "opts": {
+      "A": "HDD phải dùng ROM để lưu mọi dữ liệu người dùng",
+      "B": "HDD không thể lưu dữ liệu sau khi mất nguồn điện",
+      "C": "HDD phụ thuộc vào đĩa quay và đầu đọc cơ học",
+      "D": "HDD sử dụng cache thay cho bộ nhớ lưu trữ chính"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 170,
+    "q": "Khi nào HDD vẫn là lựa chọn hợp lý hơn SSD?",
+    "opts": {
+      "A": "Khi cần tốc độ truy cập thấp và dữ liệu dễ mất",
+      "B": "Khi cần dung lượng lớn với chi phí thấp hơn",
+      "C": "Khi cần cài hệ điều hành để khởi động nhanh nhất",
+      "D": "Khi cần thay thế RAM trong lúc chạy ứng dụng"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 171,
+    "q": "Trong CPU, khối nào chịu trách nhiệm điều phối hoạt động của các thành phần khác?",
+    "opts": {
+      "A": "ALU",
+      "B": "CU",
+      "C": "Register File",
+      "D": "Data Bus"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 172,
+    "q": "ALU trong CPU có vai trò chính nào?",
+    "opts": {
+      "A": "Lưu địa chỉ lệnh tiếp theo",
+      "B": "Phát tín hiệu điều khiển bus",
+      "C": "Thực hiện phép toán và logic",
+      "D": "Giữ lệnh đang được giải mã"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 173,
+    "q": "Vì sao ALU không thể hoạt động độc lập nếu thiếu CU?",
+    "opts": {
+      "A": "Vì ALU cần CU cấp dữ liệu từ ổ cứng",
+      "B": "Vì ALU cần tín hiệu chọn phép toán",
+      "C": "Vì ALU chỉ lưu lệnh chứ không xử lý",
+      "D": "Vì ALU thay thế hoàn toàn thanh ghi"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 174,
+    "q": "Phát biểu nào đúng về thanh ghi trong CPU?",
+    "opts": {
+      "A": "Có dung lượng lớn và tốc độ thấp",
+      "B": "Nằm ngoài CPU và gần bộ nhớ chính",
+      "C": "Lưu dữ liệu lâu dài khi tắt nguồn",
+      "D": "Rất nhanh nhưng dung lượng rất nhỏ"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 175,
+    "q": "Program Counter thường dùng để lưu thông tin nào?",
+    "opts": {
+      "A": "Địa chỉ của lệnh sẽ thực thi tiếp theo",
+      "B": "Kết quả phép toán vừa tạo bởi ALU",
+      "C": "Dữ liệu vừa đọc từ thiết bị ngoại vi",
+      "D": "Mã opcode của lệnh đang giải mã"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 176,
+    "q": "Instruction Register có chức năng nào trong chu trình lệnh?",
+    "opts": {
+      "A": "Lưu địa chỉ bộ nhớ cần truy cập",
+      "B": "Giữ lệnh hiện tại để CU giải mã",
+      "C": "Tăng tự động sau mỗi lần ghi RAM",
+      "D": "Chọn thiết bị I/O được quyền chạy"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 177,
+    "q": "MAR khác MBR/MDR ở điểm nào?",
+    "opts": {
+      "A": "MAR chứa dữ liệu, còn MBR chứa địa chỉ",
+      "B": "MAR nối với bus dữ liệu, MBR nối với bus địa chỉ",
+      "C": "MAR giữ địa chỉ, còn MBR/MDR giữ dữ liệu",
+      "D": "MAR chỉ dùng trong ALU, MBR chỉ dùng trong CU"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 178,
+    "q": "Trong giai đoạn Fetch, thao tác nào thường xảy ra đầu tiên?",
+    "opts": {
+      "A": "Nội dung PC được đưa vào MAR",
+      "B": "ALU thực hiện phép cộng dữ liệu",
+      "C": "Flags được cập nhật theo kết quả",
+      "D": "Operand được ghi về thanh ghi đích"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 179,
+    "q": "Vì sao cần giai đoạn Decode trước Execute?",
+    "opts": {
+      "A": "Để CPU biết lệnh yêu cầu thao tác gì",
+      "B": "Để RAM xóa lệnh đã chạy khỏi bộ nhớ",
+      "C": "Để ALU tự chọn địa chỉ lệnh tiếp theo",
+      "D": "Để bộ nhớ ngoài thay thế thanh ghi CPU"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 180,
+    "q": "Trong quá trình giải mã lệnh, opcode cho biết điều gì?",
+    "opts": {
+      "A": "Dữ liệu đầu vào nằm ở thiết bị nào",
+      "B": "Loại thao tác mà CPU cần thực hiện",
+      "C": "Kết quả sẽ hiển thị ở màn hình nào",
+      "D": "Địa chỉ vật lý của toàn bộ chương trình"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 181,
+    "q": "Operand trong một lệnh máy thường cho biết điều gì?",
+    "opts": {
+      "A": "Loại phép toán của lệnh",
+      "B": "Tốc độ xung nhịp CPU",
+      "C": "Dữ liệu hoặc vị trí dữ liệu",
+      "D": "Trạng thái của hệ điều hành"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 182,
+    "q": "Hardwired CU thường có ưu điểm nào?",
+    "opts": {
+      "A": "Dễ sửa bằng cách đổi vi chương trình",
+      "B": "Tốc độ cao do dùng mạch logic cố định",
+      "C": "Phù hợp nhất với tập lệnh rất phức tạp",
+      "D": "Có thể thay đổi hành vi sau sản xuất"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 183,
+    "q": "CU vi lập trình linh hoạt hơn Hardwired CU vì sao?",
+    "opts": {
+      "A": "Vì có thể thay đổi thông qua vi chương trình",
+      "B": "Vì không cần dùng tín hiệu điều khiển ALU",
+      "C": "Vì mọi lệnh đều thực hiện trong một clock",
+      "D": "Vì không cần bộ nhớ điều khiển bên trong"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 184,
+    "q": "Trong phép trừ nhị phân, ALU thường dùng kỹ thuật nào?",
+    "opts": {
+      "A": "Dùng số bù 2 và mạch cộng",
+      "B": "Dùng ROM để lưu mọi kết quả",
+      "C": "Dùng MBR để đảo thanh ghi PC",
+      "D": "Dùng bus địa chỉ để trừ trực tiếp"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 185,
+    "q": "Cờ Zero thường được bật trong trường hợp nào?",
+    "opts": {
+      "A": "Kết quả phép toán có bit nhớ",
+      "B": "Kết quả phép toán bằng 0",
+      "C": "Kết quả vượt giới hạn số có dấu",
+      "D": "Kết quả có số bit 1 là chẵn"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 186,
+    "q": "Carry và Overflow khác nhau chủ yếu ở điểm nào?",
+    "opts": {
+      "A": "Carry liên quan số không dấu, Overflow liên quan số có dấu",
+      "B": "Carry do CU tạo ra, Overflow do bộ nhớ chính tạo ra",
+      "C": "Carry dùng cho lệnh nhảy, Overflow dùng cho Fetch",
+      "D": "Carry lưu trong PC, Overflow lưu trong thanh ghi MAR"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 187,
+    "q": "Register File thường được thiết kế với nhiều cổng đọc/ghi để làm gì?",
+    "opts": {
+      "A": "Cho phép truy cập nhiều thanh ghi trong một chu kỳ",
+      "B": "Thay thế hoàn toàn cache trong mọi CPU hiện đại",
+      "C": "Lưu chương trình lâu dài sau khi máy tính tắt",
+      "D": "Giúp ROM đọc dữ liệu nhanh hơn thanh ghi"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 188,
+    "q": "ISA được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Bộ nhớ đệm giúp CPU giảm truy cập RAM",
+      "B": "Giao diện quy định cách phần mềm dùng CPU",
+      "C": "Mạch điều khiển xung nhịp bên trong CPU",
+      "D": "Thiết bị kết nối CPU với bộ nhớ ngoài"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 189,
+    "q": "Ba nhóm chức năng chính thường có trong ISA là gì?",
+    "opts": {
+      "A": "Cache, bus, pipeline",
+      "B": "ROM, RAM, SSD",
+      "C": "Điều khiển luồng, thao tác dữ liệu, truy xuất bộ nhớ",
+      "D": "Hệ điều hành, trình biên dịch, chương trình ứng dụng"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 190,
+    "q": "Trong ISA kiểu Stack, toán hạng thường được lấy từ đâu?",
+    "opts": {
+      "A": "Các phần tử ở đỉnh ngăn xếp",
+      "B": "Một thanh ghi tích lũy cố định",
+      "C": "Một vùng nhớ tuyệt đối trong lệnh",
+      "D": "Bộ nhớ cache dùng chung của CPU"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 191,
+    "q": "Vì sao Load–Store phù hợp với CPU hiện đại?",
+    "opts": {
+      "A": "Vì lệnh đơn giản, dễ pipeline và dễ tối ưu",
+      "B": "Vì không cần dùng thanh ghi trong khi xử lý",
+      "C": "Vì mọi lệnh đều có thể truy cập bộ nhớ trực tiếp",
+      "D": "Vì nó loại bỏ ảnh hưởng của trình biên dịch"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 192,
+    "q": "Triết lý thiết kế chính của CISC là gì?",
+    "opts": {
+      "A": "Dùng ít thanh ghi để tăng số lần truy cập bộ nhớ",
+      "B": "Đưa nhiều công việc hơn về phía phần cứng",
+      "C": "Loại bỏ mọi chế độ địa chỉ phức tạp khỏi CPU",
+      "D": "Chỉ cho phép lệnh LOAD và STORE truy cập bộ nhớ"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 193,
+    "q": "Đặc điểm nào thường gắn với kiến trúc CISC?",
+    "opts": {
+      "A": "Lệnh đơn giản, định dạng cố định, ít chế độ địa chỉ",
+      "B": "Lệnh phức tạp, định dạng biến đổi, nhiều chế độ địa chỉ",
+      "C": "Chỉ thao tác trên thanh ghi, không truy cập bộ nhớ trực tiếp",
+      "D": "Mỗi lệnh luôn hoàn thành trong đúng một chu kỳ clock"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 194,
+    "q": "Mục tiêu chính của kỹ thuật pipeline trong CPU là gì?",
+    "opts": {
+      "A": "Giảm số lượng thanh ghi cần dùng trong CPU",
+      "B": "Tăng thông lượng xử lý lệnh của bộ xử lý",
+      "C": "Làm mỗi lệnh luôn chạy trong một chu kỳ",
+      "D": "Loại bỏ hoàn toàn truy cập bộ nhớ chính"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 195,
+    "q": "Trong mô hình pipeline, phát biểu nào đúng về latency và throughput?",
+    "opts": {
+      "A": "Pipeline làm latency tăng mạnh và throughput không đổi",
+      "B": "Pipeline giảm latency từng lệnh xuống còn một chu kỳ",
+      "C": "Pipeline chủ yếu tăng throughput, không nhất thiết giảm latency",
+      "D": "Pipeline loại bỏ latency bằng cách bỏ qua stage MEM"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 196,
+    "q": "Mô hình pipeline 5 tầng kinh điển gồm các stage nào?",
+    "opts": {
+      "A": "IF – ID – EX – MEM – WB",
+      "B": "PC – IR – ALU – RAM – ROM",
+      "C": "LOAD – ADD – STORE – JUMP – HALT",
+      "D": "Fetch – Cache – Decode – Branch – Bus"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 197,
+    "q": "Vai trò chính của stage IF trong pipeline là gì?",
+    "opts": {
+      "A": "Ghi kết quả cuối cùng về Register File",
+      "B": "Lấy lệnh từ bộ nhớ và tính PC kế tiếp",
+      "C": "Thực hiện phép toán số học hoặc logic",
+      "D": "Đọc dữ liệu từ Data Memory cho lệnh load"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 198,
+    "q": "Trong stage ID, CPU thường thực hiện công việc nào?",
+    "opts": {
+      "A": "Giải mã opcode và đọc các thanh ghi nguồn",
+      "B": "Ghi dữ liệu từ bộ nhớ vào thanh ghi đích",
+      "C": "Truy cập Data Memory để đọc hoặc ghi dữ liệu",
+      "D": "Xóa các lệnh đã hoàn thành khỏi pipeline"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 199,
+    "q": "Stage EX có vai trò nào đối với lệnh lw hoặc sw?",
+    "opts": {
+      "A": "Ghi dữ liệu trực tiếp vào Register File",
+      "B": "Tính địa chỉ hiệu dụng bằng ALU",
+      "C": "Đọc lệnh tiếp theo từ Instruction Memory",
+      "D": "Cập nhật toàn bộ pipeline register"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 200,
+    "q": "Stage MEM được sử dụng rõ nhất bởi loại lệnh nào?",
+    "opts": {
+      "A": "Lệnh cộng và trừ giữa các thanh ghi",
+      "B": "Lệnh nhảy không điều kiện trong chương trình",
+      "C": "Lệnh đọc hoặc ghi dữ liệu bộ nhớ",
+      "D": "Lệnh giải mã opcode trong Control Unit"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 201,
+    "q": "Stage WB có ý nghĩa gì trong vòng đời của một lệnh?",
+    "opts": {
+      "A": "Tính địa chỉ nhánh dựa trên PC và offset",
+      "B": "Đọc dữ liệu từ Instruction Memory vào IF/ID",
+      "C": "So sánh hai thanh ghi để quyết định rẽ nhánh",
+      "D": "Ghi kết quả về thanh ghi nếu lệnh yêu cầu"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 202,
+    "q": "Pipeline register như IF/ID, ID/EX có vai trò gì?",
+    "opts": {
+      "A": "Lưu dữ liệu trung gian giữa các stage pipeline",
+      "B": "Thay thế hoàn toàn Register File trong CPU",
+      "C": "Tính toán kết quả phép cộng và phép trừ",
+      "D": "Dự đoán hướng đi của mọi lệnh rẽ nhánh"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 203,
+    "q": "Trong điều kiện lý tưởng, pipeline 5 tầng có thể đạt speedup xấp xỉ bao nhiêu khi số lệnh rất lớn?",
+    "opts": {
+      "A": "Xấp xỉ 2 lần",
+      "B": "Xấp xỉ 3 lần",
+      "C": "Xấp xỉ 5 lần",
+      "D": "Xấp xỉ 10 lần"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 204,
+    "q": "Vì sao speedup thực tế của pipeline thường thấp hơn lý thuyết?",
+    "opts": {
+      "A": "Vì mọi lệnh đều phải bỏ qua stage EX",
+      "B": "Vì hazard và stall làm giảm thông lượng",
+      "C": "Vì pipeline không dùng được với CPU hiện đại",
+      "D": "Vì Register File không thể ghi dữ liệu"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 205,
+    "q": "Hazard trong pipeline được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Tình huống làm pipeline không thể tiến hành đúng nhịp dự kiến",
+      "B": "Một kỹ thuật giúp pipeline bỏ qua các lệnh không cần thiết",
+      "C": "Một loại thanh ghi dùng để lưu kết quả của lệnh branch",
+      "D": "Cơ chế tự động tăng số stage để tăng tốc độ clock"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 206,
+    "q": "Ba loại hazard chính trong pipeline là gì?",
+    "opts": {
+      "A": "Cache, Register và Memory hazard",
+      "B": "IF hazard, ID hazard và EX hazard",
+      "C": "Data, Control và Structural hazard",
+      "D": "ALU, Bus và Clock hazard"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 207,
+    "q": "Hệ điều hành được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Phần mềm hệ thống quản lý tài nguyên và hỗ trợ ứng dụng",
+      "B": "Thiết bị phần cứng chuyên xử lý các phép toán số học",
+      "C": "Ứng dụng văn phòng dùng để tạo tài liệu và bảng tính",
+      "D": "Bộ nhớ lưu dữ liệu tạm thời khi chương trình đang chạy"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 208,
+    "q": "Trong mô hình lớp của hệ thống máy tính, hệ điều hành thường nằm ở đâu?",
+    "opts": {
+      "A": "Nằm trên ứng dụng và dưới người dùng",
+      "B": "Nằm giữa phần cứng và ứng dụng",
+      "C": "Nằm trong CPU và thay thế thanh ghi",
+      "D": "Nằm ngoài hệ thống và chỉ dùng khi lỗi"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 209,
+    "q": "Thành phần nào được xem là lõi trung tâm của hệ điều hành?",
+    "opts": {
+      "A": "Shell",
+      "B": "Kernel",
+      "C": "File Explorer",
+      "D": "Web browser"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 210,
+    "q": "Kernel có vai trò nào sau đây?",
+    "opts": {
+      "A": "Quản lý tiến trình, bộ nhớ, thiết bị và xử lý ngắt",
+      "B": "Soạn thảo văn bản và trình chiếu nội dung cho người dùng",
+      "C": "Lưu dữ liệu cá nhân dưới dạng thư mục trên màn hình",
+      "D": "Thiết kế giao diện đồ họa cho mọi phần mềm ứng dụng"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 211,
+    "q": "Shell trong hệ điều hành có chức năng chính nào?",
+    "opts": {
+      "A": "Lưu trữ dữ liệu lâu dài trên ổ cứng",
+      "B": "Thực hiện trực tiếp mọi phép toán của CPU",
+      "C": "Là giao diện trung gian giữa người dùng và kernel",
+      "D": "Cấp nguồn điện cho các thiết bị ngoại vi"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 212,
+    "q": "CLI và GUI khác nhau chủ yếu ở điểm nào?",
+    "opts": {
+      "A": "CLI dùng lệnh văn bản, GUI dùng giao diện đồ họa",
+      "B": "CLI là phần cứng, GUI là phần mềm hệ thống",
+      "C": "CLI chỉ có trên điện thoại, GUI chỉ có trên máy chủ",
+      "D": "CLI quản lý RAM, GUI quản lý tiến trình"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 213,
+    "q": "API và system call có ý nghĩa chung nào?",
+    "opts": {
+      "A": "Giúp ứng dụng yêu cầu dịch vụ từ hệ điều hành",
+      "B": "Giúp phần cứng bỏ qua vai trò của hệ điều hành",
+      "C": "Giúp người dùng cắm thêm RAM vào máy tính",
+      "D": "Giúp màn hình hiển thị nhiều màu hơn"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 214,
+    "q": "Trong lịch sử hệ điều hành, xử lý theo lô có đặc điểm nào?",
+    "opts": {
+      "A": "Gom nhiều job lại và xử lý tuần tự",
+      "B": "Cho phép mọi người dùng tương tác tức thời",
+      "C": "Chạy ứng dụng di động trên điện thoại thông minh",
+      "D": "Tạo giao diện đồ họa bằng chuột và biểu tượng"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 215,
+    "q": "Time-sharing giúp nhiều người dùng cùng sử dụng hệ thống bằng cách nào?",
+    "opts": {
+      "A": "Chia CPU thành các lát thời gian nhỏ",
+      "B": "Chia ổ cứng thành nhiều sector vật lý",
+      "C": "Chia màn hình thành nhiều vùng màu khác nhau",
+      "D": "Chia file thành nhiều phần để sao lưu nhanh hơn"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 216,
+    "q": "Sự ra đời của GUI có tác động lớn nhất nào?",
+    "opts": {
+      "A": "Giúp máy tính dễ dùng hơn với người phổ thông",
+      "B": "Làm CPU không còn cần thực hiện lệnh máy",
+      "C": "Khiến hệ điều hành không cần quản lý bộ nhớ",
+      "D": "Thay thế hoàn toàn dòng lệnh trong mọi hệ thống"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 217,
+    "q": "Linux có điểm nổi bật nào trong lịch sử hệ điều hành?",
+    "opts": {
+      "A": "Là hệ điều hành mã nguồn mở, ảnh hưởng mạnh đến server",
+      "B": "Là hệ điều hành chỉ dùng được trên máy tính không có mạng",
+      "C": "Là giao diện đồ họa đầu tiên chạy trên nền MS-DOS",
+      "D": "Là bộ nhớ chỉ đọc dùng để khởi động máy tính cá nhân"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 218,
+    "q": "Hệ điều hành hiện nay không chỉ xuất hiện trên máy tính cá nhân mà còn có ở đâu?",
+    "opts": {
+      "A": "Điện thoại, thiết bị IoT, máy chủ cloud và hệ thống nhúng",
+      "B": "Chỉ trong màn hình máy tính và bàn phím cơ học",
+      "C": "Chỉ trong CPU, RAM và các thanh ghi xử lý",
+      "D": "Chỉ trong các file văn bản do người dùng tạo ra"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 219,
+    "q": "Bản chất của ngắt trong CPU là gì?",
+    "opts": {
+      "A": "Cơ chế làm CPU tạm dừng luồng hiện tại để xử lý sự kiện",
+      "B": "Bộ nhớ đặc biệt dùng để lưu dữ liệu của thiết bị ngoại vi",
+      "C": "Một chương trình ứng dụng chạy thay cho hệ điều hành",
+      "D": "Tín hiệu giúp tăng tốc độ xung nhịp khi CPU bị chậm"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 220,
+    "q": "Ba bước ý nghĩa nhất của cơ chế ngắt có thể tóm tắt bằng cụm nào?",
+    "opts": {
+      "A": "Fetch – Decode – Execute",
+      "B": "Pause – Redirect – Resume",
+      "C": "Read – Write – Store",
+      "D": "Open – Process – Close"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 221,
+    "q": "Vì sao CPU cần lưu ngữ cảnh trước khi xử lý ngắt?",
+    "opts": {
+      "A": "Để quay lại đúng trạng thái chương trình sau khi ISR kết thúc",
+      "B": "Để xóa toàn bộ dữ liệu cũ trước khi chạy chương trình khác",
+      "C": "Để chuyển dữ liệu thiết bị trực tiếp vào thanh ghi người dùng",
+      "D": "Để tránh phải tra bảng vector ngắt trong lần xử lý tiếp theo"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 222,
+    "q": "Thành phần nào chứa địa chỉ các chương trình xử lý ngắt?",
+    "opts": {
+      "A": "Register File",
+      "B": "ALU Control",
+      "C": "IVT hoặc IDT",
+      "D": "Data Cache"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 223,
+    "q": "ISR trong cơ chế ngắt là gì?",
+    "opts": {
+      "A": "Chương trình con đặc biệt dùng để xử lý một loại ngắt",
+      "B": "Thanh ghi lưu địa chỉ lệnh tiếp theo sau khi ngắt xảy ra",
+      "C": "Bộ điều khiển phần cứng dùng để phân phối tín hiệu IRQ",
+      "D": "Vùng nhớ chứa danh sách tiến trình đang chờ CPU xử lý"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 224,
+    "q": "Trong quy trình xử lý ngắt, vector ngắt được dùng để làm gì?",
+    "opts": {
+      "A": "Chọn tiến trình có mức ưu tiên cao nhất trong ready queue",
+      "B": "Tìm entry tương ứng trong bảng IVT hoặc IDT",
+      "C": "Lưu toàn bộ dữ liệu đọc được từ cổng I/O thiết bị",
+      "D": "Xác định dung lượng bộ nhớ cần cấp cho ISR"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 225,
+    "q": "Ngắt cứng được gọi là không đồng bộ vì sao?",
+    "opts": {
+      "A": "Vì xảy ra độc lập với vị trí lệnh hiện tại của chương trình",
+      "B": "Vì luôn xảy ra đúng tại lệnh INT do chương trình tạo ra",
+      "C": "Vì CPU chỉ xử lý sau khi chương trình tự gọi system call",
+      "D": "Vì nó chỉ xuất hiện khi hệ điều hành đã tắt toàn bộ IRQ"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 226,
+    "q": "Timer interrupt có vai trò quan trọng nào trong hệ điều hành?",
+    "opts": {
+      "A": "Hỗ trợ lập lịch và chuyển đổi giữa các tiến trình",
+      "B": "Lưu trữ vĩnh viễn trạng thái của toàn bộ chương trình",
+      "C": "Biến mọi lệnh người dùng thành lệnh kernel mode",
+      "D": "Thay thế driver trong giao tiếp với thiết bị ngoại vi"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 227,
+    "q": "Maskable interrupt khác Non-Maskable Interrupt ở điểm nào?",
+    "opts": {
+      "A": "Maskable có thể tạm che, NMI thì không thể bị vô hiệu hóa",
+      "B": "Maskable do CPU tạo ra, NMI chỉ do chương trình gọi bằng INT",
+      "C": "Maskable chỉ dùng cho lỗi nghiêm trọng, NMI dùng cho bàn phím",
+      "D": "Maskable không cần vector, NMI luôn phải dùng polling để xử lý"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 228,
+    "q": "Ngắt mềm khác ngắt cứng ở điểm nào?",
+    "opts": {
+      "A": "Ngắt mềm do chương trình tạo ra bằng lệnh đặc biệt",
+      "B": "Ngắt mềm luôn đến từ thiết bị ngoại vi bên ngoài CPU",
+      "C": "Ngắt mềm không dùng bảng vector ngắt khi xử lý",
+      "D": "Ngắt mềm không thể dùng để gọi dịch vụ hệ điều hành"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 229,
+    "q": "Exception khác software interrupt ở điểm nào?",
+    "opts": {
+      "A": "Exception do CPU tự phát hiện trong quá trình thực thi lệnh",
+      "B": "Exception luôn do người dùng nhấn phím hoặc di chuyển chuột",
+      "C": "Exception chỉ dùng để chương trình yêu cầu dịch vụ hệ điều hành",
+      "D": "Exception xảy ra khi PIC gửi IRQ từ thiết bị ngoại vi đến CPU"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 230,
+    "q": "Page Fault thường được xếp vào loại exception nào?",
+    "opts": {
+      "A": "Trap",
+      "B": "Fault",
+      "C": "Abort",
+      "D": "IRQ"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 231,
+    "q": "System call có vai trò nào trong hệ điều hành?",
+    "opts": {
+      "A": "Cơ chế để chương trình user mode yêu cầu dịch vụ kernel",
+      "B": "Thiết bị phần cứng dùng để phát tín hiệu IRQ cho CPU",
+      "C": "Bộ nhớ chứa địa chỉ ISR của tất cả thiết bị ngoại vi",
+      "D": "Lệnh giúp CPU bỏ qua việc kiểm tra quyền truy cập hệ thống"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 232,
+    "q": "Điểm khác biệt cốt lõi giữa Program và Process là gì?",
+    "opts": {
+      "A": "Program là file thụ động, Process là chương trình đang thực thi",
+      "B": "Program luôn nằm trong RAM, Process chỉ nằm trên ổ đĩa",
+      "C": "Program có PID riêng, Process không có định danh hệ thống",
+      "D": "Program được CPU lập lịch, Process chỉ chứa mã nguồn"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 233,
+    "q": "Khi mở cùng một chương trình hai lần, hệ điều hành thường tạo ra điều gì?",
+    "opts": {
+      "A": "Một process dùng chung toàn bộ stack",
+      "B": "Hai process riêng từ cùng một program",
+      "C": "Hai program mới trong cùng một file",
+      "D": "Một thread thay thế toàn bộ process"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 234,
+    "q": "Trong không gian bộ nhớ của process, vùng Text thường chứa gì?",
+    "opts": {
+      "A": "Mã lệnh của chương trình, thường ở chế độ chỉ đọc",
+      "B": "Biến cục bộ và địa chỉ trả về của lời gọi hàm",
+      "C": "Bộ nhớ cấp phát động trong quá trình thực thi",
+      "D": "Danh sách file descriptor đang mở của process"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 235,
+    "q": "Vùng Heap trong process dùng chủ yếu cho mục đích nào?",
+    "opts": {
+      "A": "Lưu mã máy của chương trình sau khi biên dịch",
+      "B": "Lưu tham số hàm và biến cục bộ tạm thời",
+      "C": "Cấp phát bộ nhớ động trong lúc chương trình chạy",
+      "D": "Chứa PID và trạng thái lập lịch của tiến trình"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 236,
+    "q": "Nếu chương trình gọi hàm đệ quy quá sâu, vùng nào dễ gặp lỗi nhất?",
+    "opts": {
+      "A": "Text",
+      "B": "Data",
+      "C": "Heap",
+      "D": "Stack"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 237,
+    "q": "PID có vai trò chính nào trong hệ điều hành?",
+    "opts": {
+      "A": "Định danh duy nhất một process tại một thời điểm",
+      "B": "Lưu địa chỉ vùng heap đang mở rộng của process",
+      "C": "Xác định số lượng thread tối đa trong process",
+      "D": "Thay thế PCB khi hệ thống cần context switch"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 238,
+    "q": "Vì sao không thể dùng tên chương trình để thay thế hoàn toàn PID?",
+    "opts": {
+      "A": "Vì nhiều process có thể được tạo từ cùng một program",
+      "B": "Vì tên chương trình chỉ tồn tại trong kernel mode",
+      "C": "Vì PID chỉ dùng cho thread, không dùng cho process",
+      "D": "Vì tên chương trình luôn thay đổi sau mỗi system call"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 239,
+    "q": "Trong Unix/Linux, fork() có ý nghĩa nào?",
+    "opts": {
+      "A": "Thay thế chương trình hiện tại bằng chương trình mới",
+      "B": "Tạo một process con gần giống process cha",
+      "C": "Chờ process con kết thúc trước khi cha chạy tiếp",
+      "D": "Xóa process hiện tại và thu hồi toàn bộ tài nguyên"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 240,
+    "q": "Sau khi fork() thành công, giá trị trả về trong process con là gì?",
+    "opts": {
+      "A": "PID của process cha",
+      "B": "PID của process con",
+      "C": "Giá trị 0",
+      "D": "Giá trị -1"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 241,
+    "q": "Trong Windows, CreateProcess() tương đương gần nhất với cơ chế nào trong Unix/Linux?",
+    "opts": {
+      "A": "Chỉ tương đương fork()",
+      "B": "Chỉ tương đương wait()",
+      "C": "Kết hợp tạo process và nạp chương trình",
+      "D": "Kết hợp kill() và thu hồi tài nguyên"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 242,
+    "q": "Thread được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Một file chương trình được lưu trên ổ đĩa",
+      "B": "Một luồng thực thi nằm bên trong process",
+      "C": "Một bảng chứa toàn bộ thông tin process",
+      "D": "Một vùng nhớ tách biệt hoàn toàn khỏi process"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 243,
+    "q": "Các thread trong cùng một process thường chia sẻ thành phần nào?",
+    "opts": {
+      "A": "Stack riêng và Program Counter riêng",
+      "B": "Code, Data, Heap và tài nguyên process",
+      "C": "PID riêng và không gian địa chỉ riêng",
+      "D": "TCB riêng và toàn bộ thanh ghi riêng"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 244,
+    "q": "Thành phần nào thường là riêng biệt đối với từng thread?",
+    "opts": {
+      "A": "Heap",
+      "B": "Data",
+      "C": "Stack",
+      "D": "Code"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 245,
+    "q": "Ready Queue chứa những tiến trình nào?",
+    "opts": {
+      "A": "Các tiến trình đã kết thúc nhưng chưa được thu hồi tài nguyên",
+      "B": "Các tiến trình đang chờ I/O từ thiết bị ngoại vi",
+      "C": "Các tiến trình sẵn sàng chạy và đang chờ CPU",
+      "D": "Các tiến trình đang chiếm CPU trên từng lõi xử lý"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 246,
+    "q": "Điểm khác nhau chính giữa non-preemptive và preemptive scheduling là gì?",
+    "opts": {
+      "A": "Non-preemptive dùng Ready Queue, preemptive không dùng hàng đợi",
+      "B": "Preemptive có thể thu hồi CPU từ tiến trình đang chạy",
+      "C": "Non-preemptive chỉ dùng cho hệ thống đa lõi hiện đại",
+      "D": "Preemptive không cần context switch khi đổi tiến trình"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 247,
+    "q": "Turnaround time của một tiến trình được tính như thế nào?",
+    "opts": {
+      "A": "Finish time trừ Arrival time",
+      "B": "Start time trừ Arrival time",
+      "C": "CPU burst trừ Waiting time",
+      "D": "Response time cộng Priority"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 248,
+    "q": "Waiting time được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Tổng thời gian tiến trình chờ trong Ready Queue",
+      "B": "Tổng thời gian tiến trình thực thi trên CPU",
+      "C": "Thời gian từ yêu cầu đến phản hồi đầu tiên",
+      "D": "Thời gian tiến trình chờ thiết bị I/O hoàn thành"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 249,
+    "q": "Response time khác turnaround time ở điểm nào?",
+    "opts": {
+      "A": "Response time chỉ tính đến phản hồi đầu tiên, không cần chờ hoàn thành",
+      "B": "Response time luôn lớn hơn turnaround time trong hệ thống tương tác",
+      "C": "Response time chỉ áp dụng cho batch system, không áp dụng desktop",
+      "D": "Response time đo số tiến trình hoàn thành trong một đơn vị thời gian"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 250,
+    "q": "Throughput dùng để đánh giá điều gì?",
+    "opts": {
+      "A": "Tỷ lệ phần trăm thời gian CPU đang hoạt động",
+      "B": "Số tiến trình hoàn thành trong một đơn vị thời gian",
+      "C": "Tổng thời gian một tiến trình chờ trong Ready Queue",
+      "D": "Mức độ ưu tiên hiện tại của tiến trình đang chạy"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 251,
+    "q": "Nếu time quantum của Round Robin quá lớn, thuật toán sẽ có xu hướng giống thuật toán nào?",
+    "opts": {
+      "A": "SRTF",
+      "B": "SJF",
+      "C": "FCFS",
+      "D": "Priority"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 252,
+    "q": "Vì sao time quantum quá nhỏ có thể làm giảm hiệu suất hệ thống?",
+    "opts": {
+      "A": "Vì số lần context switch tăng, gây overhead lớn",
+      "B": "Vì tiến trình dài luôn được chạy đến khi kết thúc",
+      "C": "Vì Ready Queue không còn chứa tiến trình nào chờ CPU",
+      "D": "Vì CPU không thể thu hồi tiến trình đang Running"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 253,
+    "q": "Race condition xảy ra trong tình huống nào?",
+    "opts": {
+      "A": "Nhiều tiến trình cùng truy cập dữ liệu chung mà thiếu đồng bộ",
+      "B": "Một tiến trình chỉ đọc dữ liệu riêng trong không gian địa chỉ của nó",
+      "C": "CPU chuyển từ Running sang Waiting khi tiến trình yêu cầu I/O",
+      "D": "Một chương trình được nạp vào bộ nhớ nhưng chưa bắt đầu chạy"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 254,
+    "q": "Điểm nguy hiểm nhất của race condition là gì?",
+    "opts": {
+      "A": "Lỗi luôn xuất hiện ngay trong mọi lần chạy chương trình",
+      "B": "Lỗi chỉ xảy ra khi chương trình không dùng biến toàn cục",
+      "C": "Kết quả phụ thuộc vào thứ tự thực thi không dự đoán trước",
+      "D": "Hệ điều hành sẽ tự động dừng mọi tiến trình đang chạy"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 255,
+    "q": "Pipe trong Unix/Linux có đặc điểm nào sau đây?",
+    "opts": {
+      "A": "Là kênh dữ liệu một chiều theo dạng FIFO",
+      "B": "Là vùng nhớ chung có thể ghi đồng thời tự do",
+      "C": "Là socket mạng dùng riêng cho giao tiếp TCP",
+      "D": "Là tín hiệu bất đồng bộ không mang dữ liệu"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 256,
+    "q": "Trong ví dụ ls | grep \".txt\", pipe đóng vai trò gì?",
+    "opts": {
+      "A": "Chuyển output của ls thành input cho grep",
+      "B": "Tạo một vùng nhớ dùng chung giữa hai chương trình",
+      "C": "Gửi tín hiệu SIGTERM từ ls sang grep",
+      "D": "Cấp phát thêm CPU quantum cho tiến trình grep"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 257,
+    "q": "Socket khác Pipe ở điểm nào?",
+    "opts": {
+      "A": "Socket chỉ truyền một chiều, Pipe hỗ trợ hai chiều mặc định",
+      "B": "Socket là endpoint hai chiều, có thể dùng cùng máy hoặc qua mạng",
+      "C": "Socket chỉ truyền signal, Pipe truyền dữ liệu có cấu trúc type",
+      "D": "Socket không hỗ trợ client–server, Pipe hỗ trợ port mạng"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 258,
+    "q": "Tín hiệu nào thường dùng để buộc tiến trình kết thúc ngay và không thể bị bắt?",
+    "opts": {
+      "A": "SIGINT",
+      "B": "SIGTERM",
+      "C": "SIGKILL",
+      "D": "SIGSEGV"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 259,
+    "q": "Trong Resource Allocation Graph, cạnh P → R biểu diễn điều gì?",
+    "opts": {
+      "A": "Tài nguyên R đã được cấp cho tiến trình P",
+      "B": "Tiến trình P đang yêu cầu tài nguyên R",
+      "C": "Tài nguyên R đã bị kernel thu hồi từ P",
+      "D": "Tiến trình P đã hoàn thành và trả R"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 260,
+    "q": "Với mỗi tài nguyên chỉ có một instance, chu trình trong RAG cho biết điều gì?",
+    "opts": {
+      "A": "Chắc chắn có deadlock",
+      "B": "Chắc chắn không có deadlock",
+      "C": "Chỉ là dấu hiệu nghi ngờ",
+      "D": "Chỉ xảy ra với socket TCP"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 261,
+    "q": "Trong thuật toán Banker, Need được tính như thế nào?",
+    "opts": {
+      "A": "Need = Available − Allocation",
+      "B": "Need = Max − Allocation",
+      "C": "Need = Total − Available",
+      "D": "Need = Request − Max"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 262,
+    "q": "MMU có nhiệm vụ chính nào trong hệ thống bộ nhớ?",
+    "opts": {
+      "A": "Dịch địa chỉ logic thành địa chỉ vật lý khi CPU truy cập RAM",
+      "B": "Chọn tiến trình có priority cao nhất để đưa vào Running",
+      "C": "Lưu toàn bộ nội dung RAM xuống disk khi hệ thống tắt",
+      "D": "Biên dịch lệnh hợp ngữ thành mã máy trước khi chạy"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 263,
+    "q": "TLB được dùng để giải quyết vấn đề nào?",
+    "opts": {
+      "A": "Giảm thời gian tra cứu ánh xạ địa chỉ thường dùng",
+      "B": "Tăng kích thước vật lý của RAM trong hệ thống",
+      "C": "Loại bỏ hoàn toàn nhu cầu dùng bảng trang",
+      "D": "Thay thế ổ đĩa khi xảy ra thiếu bộ nhớ vật lý"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 264,
+    "q": "Trong phân vùng cố định, nguyên nhân chính gây nội phân mảnh là gì?",
+    "opts": {
+      "A": "Tiến trình nhỏ hơn partition nhưng vẫn chiếm toàn bộ vùng",
+      "B": "Bộ nhớ trống bị chia thành nhiều mảnh rời rạc không liền nhau",
+      "C": "Page table quá lớn làm tốn bộ nhớ quản lý của hệ điều hành",
+      "D": "Các segment phát triển độc lập làm chồng lấn vùng dữ liệu"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 265,
+    "q": "Trong phân vùng động, ngoại phân mảnh xảy ra khi nào?",
+    "opts": {
+      "A": "Một partition cố định còn dư nhưng không chia được cho tiến trình khác",
+      "B": "Tổng bộ nhớ trống đủ nhưng không có vùng liên tục đủ lớn",
+      "C": "Bảng trang của tiến trình có quá nhiều mục chưa được sử dụng",
+      "D": "Offset vượt quá limit của segment nên truy cập bị từ chối"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 266,
+    "q": "Compaction trong quản lý bộ nhớ nhằm mục đích gì?",
+    "opts": {
+      "A": "Di chuyển tiến trình để gom các vùng trống thành khối liên tục",
+      "B": "Chia tiến trình thành các trang có kích thước bằng nhau",
+      "C": "Tăng số lượng bit offset trong địa chỉ logic của tiến trình",
+      "D": "Lưu ánh xạ page-frame thường dùng vào bộ nhớ đệm TLB"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 267,
+    "q": "Trong phân trang, địa chỉ logic thường được tách thành hai phần nào?",
+    "opts": {
+      "A": "Segment number và segment limit",
+      "B": "Page number và offset",
+      "C": "Frame base và dirty bit",
+      "D": "PID và physical address"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 268,
+    "q": "Nếu page size là 4KB thì offset cần bao nhiêu bit?",
+    "opts": {
+      "A": "10 bit",
+      "B": "11 bit",
+      "C": "12 bit",
+      "D": "16 bit"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 269,
+    "q": "Swapping trong bộ nhớ ảo liên quan đến thao tác nào?",
+    "opts": {
+      "A": "Chuyển dữ liệu trang giữa RAM và vùng lưu trữ ngoài",
+      "B": "Chuyển tiến trình từ Ready Queue sang Running Queue",
+      "C": "Chuyển dữ liệu từ thanh ghi ALU sang thanh ghi PC",
+      "D": "Chuyển message từ socket TCP sang UDP tự động"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 270,
+    "q": "Hiện tượng thrashing xảy ra khi nào?",
+    "opts": {
+      "A": "Hệ thống dành quá nhiều thời gian đổi trang thay vì thực thi chương trình",
+      "B": "Hệ thống không có bất kỳ page fault nào trong quá trình chạy",
+      "C": "Tất cả tiến trình đều chỉ truy cập một trang duy nhất trong RAM",
+      "D": "CPU chỉ chạy tiến trình kernel và không có tiến trình người dùng"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 271,
+    "q": "Vì sao Optimal không được triển khai trực tiếp trong hệ điều hành thực?",
+    "opts": {
+      "A": "Vì nó cần biết trước chuỗi truy cập trang trong tương lai",
+      "B": "Vì nó luôn tạo nhiều page fault hơn FIFO và Clock",
+      "C": "Vì nó không thể dùng với bảng trang nhiều cấp",
+      "D": "Vì nó chỉ hoạt động khi không có bộ nhớ ảo"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 272,
+    "q": "Ba phương pháp cấp phát khối chính trong hệ thống tệp là gì?",
+    "opts": {
+      "A": "FIFO, LRU và Clock",
+      "B": "First-fit, Best-fit và Worst-fit",
+      "C": "Liên tục, liên kết và chỉ mục",
+      "D": "Phân trang, phân đoạn và hoán trang"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 273,
+    "q": "Nhược điểm của FAT khi đĩa có dung lượng rất lớn là gì?",
+    "opts": {
+      "A": "Bảng FAT có thể phình to và tốn nhiều RAM khi nạp",
+      "B": "Không thể lưu được tệp nhỏ hơn một block dữ liệu",
+      "C": "Bắt buộc phải dùng compaction sau mỗi lần ghi tệp",
+      "D": "Không hỗ trợ duyệt tuần tự qua các block của tệp"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 274,
+    "q": "Với block 4KB và con trỏ 4 byte, một khối chỉ mục chứa tối đa bao nhiêu con trỏ?",
+    "opts": {
+      "A": "512 con trỏ",
+      "B": "1024 con trỏ",
+      "C": "2048 con trỏ",
+      "D": "4096 con trỏ"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 275,
+    "q": "Thư mục được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Một tệp đặc biệt chứa danh sách tệp và thư mục con",
+      "B": "Một vùng RAM riêng dùng để chứa stack của tiến trình",
+      "C": "Một thuật toán chọn block trống khi ghi dữ liệu mới",
+      "D": "Một bảng lưu frame vật lý cho từng trang bộ nhớ ảo"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 276,
+    "q": "Trong đường dẫn tương đối, ký hiệu .. thường có ý nghĩa gì?",
+    "opts": {
+      "A": "Thư mục hiện hành",
+      "B": "Thư mục cha",
+      "C": "Thư mục gốc",
+      "D": "Tệp thực thi"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 277,
+    "q": "Quy trình journaling cơ bản thường diễn ra theo thứ tự nào?",
+    "opts": {
+      "A": "Ghi ý định → thực hiện thao tác → đánh dấu hoàn tất",
+      "B": "Xóa dữ liệu → kiểm tra quyền → tạo thư mục mới",
+      "C": "Đọc toàn đĩa → chống phân mảnh → ghi backup",
+      "D": "Tạo snapshot → xóa journal → cấp phát lại inode"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 278,
+    "q": "Assembly được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Ngôn ngữ cấp thấp gần với lệnh máy nhưng dễ đọc hơn mã nhị phân",
+      "B": "Ngôn ngữ cấp cao dùng để mô tả giao diện đồ họa người dùng",
+      "C": "Công cụ quản lý tệp và thư mục trong hệ điều hành hiện đại",
+      "D": "Thuật toán lập lịch CPU dùng để chọn tiến trình tiếp theo"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 279,
+    "q": "Assembly khác mã máy ở điểm nào?",
+    "opts": {
+      "A": "Assembly dùng ký hiệu gợi nhớ, mã máy dùng chuỗi bit",
+      "B": "Assembly chỉ chạy trong RAM, mã máy chỉ nằm trên đĩa",
+      "C": "Assembly là phần cứng, mã máy là phần mềm ứng dụng",
+      "D": "Assembly dùng cho file ảnh, mã máy dùng cho file âm thanh"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 280,
+    "q": "Ba thành phần phần cứng chính của hệ thống I/O là gì?",
+    "opts": {
+      "A": "Thiết bị, controller và bus",
+      "B": "CPU, ALU và thanh ghi",
+      "C": "Page, frame và TLB",
+      "D": "File, inode và bitmap"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 281,
+    "q": "Controller trong hệ thống I/O có vai trò nào?",
+    "opts": {
+      "A": "Là mạch trung gian nhận lệnh, báo trạng thái và đệm dữ liệu",
+      "B": "Là thuật toán lập lịch quyết định tiến trình nào được chạy tiếp",
+      "C": "Là vùng nhớ dùng để lưu các trang ảo chưa có trong RAM",
+      "D": "Là bảng quản lý tên tệp, quyền truy cập và metadata"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 282,
+    "q": "Vì sao CPU thường làm việc với controller thay vì thiết bị thô?",
+    "opts": {
+      "A": "Vì controller chuẩn hóa giao tiếp và che bớt chi tiết thiết bị",
+      "B": "Vì thiết bị thô luôn dùng cùng tập lệnh với CPU chính",
+      "C": "Vì controller thay thế hoàn toàn bus trong mọi hệ thống",
+      "D": "Vì CPU chỉ có thể truy cập dữ liệu đã nằm trong ổ đĩa"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 283,
+    "q": "Port trong I/O được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Địa chỉ dùng để CPU truy cập các thanh ghi I/O của controller",
+      "B": "Vùng nhớ chứa toàn bộ dữ liệu của tiến trình trong user mode",
+      "C": "Khung trang vật lý được cấp phát khi xảy ra page fault hợp lệ",
+      "D": "Tên thư mục dùng để định danh file trong cấu trúc cây thư mục"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 284,
+    "q": "Buffering được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Dùng vùng nhớ trung gian để giữ tạm dữ liệu trong quá trình truyền",
+      "B": "Lưu bản sao dữ liệu thường dùng để truy cập lại nhanh hơn",
+      "C": "Xếp hàng các công việc I/O cho thiết bị chỉ phục vụ tuần tự",
+      "D": "Tạo bản sao đầy đủ của dữ liệu nhằm phục hồi sau sự cố"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 285,
+    "q": "Công thức tổng quát của access time trên HDD là gì?",
+    "opts": {
+      "A": "Access time = waiting time + response time + turnaround time",
+      "B": "Access time = page fault time + swap time + cache hit time",
+      "C": "Access time = seek time + rotational latency + transfer time",
+      "D": "Access time = burst time + quantum time + context switch time"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 286,
+    "q": "Vì sao định thời đĩa đặc biệt quan trọng với HDD?",
+    "opts": {
+      "A": "Vì HDD có head cơ học, thứ tự request ảnh hưởng đến head movement",
+      "B": "Vì HDD không thể lưu dữ liệu nếu request không được sắp xếp lại",
+      "C": "Vì HDD luôn xử lý mọi request nhanh như nhau ở mọi cylinder",
+      "D": "Vì HDD không có controller nên hệ điều hành phải thay thế phần cứng"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 287,
+    "q": "Với head ban đầu ở 50, hướng tăng dần, request 82, 170, 43, 140, 24, 16, 190, thứ tự C-SCAN đúng là gì?",
+    "opts": {
+      "A": "50 → 43 → 24 → 16 → 82 → 140 → 170 → 190",
+      "B": "50 → 82 → 140 → 170 → 190 → 43 → 24 → 16",
+      "C": "50 → 82 → 140 → 170 → 190 → 199 → 0 → 16 → 24 → 43",
+      "D": "50 → 82 → 140 → 170 → 190 → 16 → 24 → 43"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 288,
+    "q": "Với ví dụ head ở 50 và hướng tăng dần, LOOK sẽ đổi chiều tại đâu?",
+    "opts": {
+      "A": "Cylinder 0",
+      "B": "Cylinder 190",
+      "C": "Cylinder 199",
+      "D": "Cylinder 43"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 289,
+    "q": "Với cùng ví dụ, thứ tự phục vụ của LOOK là gì?",
+    "opts": {
+      "A": "50 → 82 → 140 → 170 → 190 → 43 → 24 → 16",
+      "B": "50 → 82 → 140 → 170 → 190 → 199 → 0 → 16",
+      "C": "50 → 43 → 24 → 16 → 82 → 140 → 170 → 190",
+      "D": "50 → 82 → 140 → 170 → 190 → 16 → 24 → 43"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 290,
+    "q": "Với head ban đầu ở 50, hướng tăng dần, request 82, 170, 43, 140, 24, 16, 190, vì sao LOOK không cộng đoạn 190 → 199?",
+    "opts": {
+      "A": "Vì cylinder 199 luôn bị hệ điều hành bỏ qua khi định thời",
+      "B": "Vì LOOK không đi đến biên nếu không có request ở đó",
+      "C": "Vì 199 là cylinder logic, không phải cylinder vật lý của HDD",
+      "D": "Vì đoạn từ 190 đến 199 thuộc về rotational latency"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 291,
+    "q": "Với ví dụ head ở 50, hướng tăng dần, thứ tự C-LOOK đúng là gì?",
+    "opts": {
+      "A": "50 → 82 → 140 → 170 → 190 → 199 → 0 → 16 → 24 → 43",
+      "B": "50 → 43 → 24 → 16 → 82 → 140 → 170 → 190",
+      "C": "50 → 82 → 140 → 170 → 190 → 16 → 24 → 43",
+      "D": "50 → 82 → 140 → 170 → 190 → 43 → 24 → 16"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 292,
+    "q": "Với head ban đầu ở 50, hướng tăng dần, request 82, 170, 43, 140, 24, 16, 190, tổng head movement của C-LOOK là bao nhiêu nếu tính cả đoạn quay vòng 190 → 16?",
+    "opts": {
+      "A": "314 cylinder",
+      "B": "341 cylinder",
+      "C": "391 cylinder",
+      "D": "332 cylinder"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 293,
+    "q": "RAID được hiểu đúng nhất là gì?",
+    "opts": {
+      "A": "Thuật toán chọn request gần nhất để giảm seek time",
+      "B": "Cơ chế cache dữ liệu file trong RAM để giảm đọc đĩa",
+      "C": "Kỹ thuật tổ chức nhiều ổ đĩa thành hệ thống lưu trữ logic",
+      "D": "Công cụ sao lưu định kỳ để phục hồi dữ liệu đã xóa nhầm"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 294,
+    "q": "RAID 0 có đặc điểm nào?",
+    "opts": {
+      "A": "Dùng mirroring để sao chép dữ liệu giống nhau trên nhiều ổ",
+      "B": "Dùng striping để chia dữ liệu nhưng không có dự phòng",
+      "C": "Dùng parity phân tán để chịu lỗi khi một ổ bị hỏng",
+      "D": "Dùng bản backup ngoài hệ thống để phục hồi dữ liệu"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 295,
+    "q": "RAID 1 phù hợp nhất với nhu cầu nào?",
+    "opts": {
+      "A": "Tăng dung lượng hữu dụng tối đa và chấp nhận mất dự phòng",
+      "B": "Cân bằng dung lượng với chịu lỗi bằng parity phân tán",
+      "C": "Tối ưu head movement trong các thuật toán định thời đĩa",
+      "D": "Tăng an toàn dữ liệu bằng cách nhân bản trên nhiều ổ"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 296,
+    "q": "Phát biểu nào phân biệt đúng RAID 0, RAID 1 và RAID 5?",
+    "opts": {
+      "A": "RAID 0 dùng striping, RAID 1 dùng mirroring, RAID 5 dùng parity phân tán",
+      "B": "RAID 0 dùng parity, RAID 1 dùng striping, RAID 5 không có dự phòng",
+      "C": "RAID 0 chịu lỗi tốt nhất, RAID 1 không dự phòng, RAID 5 chỉ tăng tốc",
+      "D": "RAID 0 dùng backup, RAID 1 dùng journaling, RAID 5 dùng disk scheduling"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 297,
+    "q": "Loại ROM nào có thể lập trình được và có thể xóa bằng tia UV?",
+    "opts": {
+      "A": "PROM",
+      "B": "EPROM",
+      "C": "EEPROM",
+      "D": "FLASH"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 298,
+    "q": "Đáp án nào dưới đây không phải là một loại tổ chức Cache?",
+    "opts": {
+      "A": "Direct Mapped (ánh xạ trực tiếp)",
+      "B": "Set-Associative (liên kết theo tập hợp)",
+      "C": "Fully Associative (liên kết đầy đủ)",
+      "D": "Block-Associative (liên kết theo khối)"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 299,
+    "q": "Loại nào sau đây không phải là chính sách thay thế Cache?",
+    "opts": {
+      "A": "FIFO (First In First Out)",
+      "B": "LIFO (Last In First Out)",
+      "C": "LRU (Least Recently Used)",
+      "D": "LFU (Least Frequently Used)"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 300,
+    "q": "Mô hình Pipeline 10 tầng, để thực hiện 1000 lệnh cần bao nhiêu chu kỳ?",
+    "opts": {
+      "A": "1009",
+      "B": "1010",
+      "C": "1011",
+      "D": "10000"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 301,
+    "q": "Nhân hệ điều hành có nhiệm vụ chính nào?",
+    "opts": {
+      "A": "Quản lý tài nguyên và điều phối các tiến trình",
+      "B": "Xử lý giao diện và các thao tác đồ họa",
+      "C": "Điều khiển kết nối và truyền dữ liệu mạng",
+      "D": "Lưu trữ dữ liệu và theo dõi thiết bị ngoại vi"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 302,
+    "q": "Điều gì xảy ra khi chương trình thực hiện lời gọi hệ thống?",
+    "opts": {
+      "A": "CPU tăng tốc độ xung nhịp để hoàn tất thao tác",
+      "B": "CPU chuyển sang chế độ nhân để xử lý yêu cầu",
+      "C": "Nhân hệ điều hành tắt tạm thời bộ lập lịch tiến trình",
+      "D": "Bộ nhớ giải phóng toàn bộ dữ liệu không cần thiết"
+    },
+    "ans": "B",
+    "type": "mcq"
+  },
+  {
+    "id": 303,
+    "q": "Một tiến trình chạy trên hệ thống 32-bit. Hãy cho biết giá trị MAX trong không gian địa chỉ logic của tiến trình là bao nhiêu?",
+    "opts": {
+      "A": "232",
+      "B": "232 + 1",
+      "C": "232 - 1",
+      "D": "32 x 210"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 304,
+    "q": "Một hệ thống có không gian địa chỉ logic là 16-bit, kích thước trang là 4KB. Bảng trang của tiến trình như sau: PTE[0] → Frame 5, PTE[1] → Frame 9, PTE[2] → Frame 2, PTE[3] → Frame 7. Địa chỉ vật lý của địa chỉ logic 0x3A70 là bao nhiêu?",
+    "opts": {
+      "A": "0x97A7",
+      "B": "0x37A7",
+      "C": "0x7A70",
+      "D": "0x737A"
+    },
+    "ans": "C",
+    "type": "mcq"
+  },
+  {
+    "id": 305,
+    "q": "Giả sử bạn mở file report.docx để chỉnh sửa nội dung sau đó tắt đi. Hệ thống tập tin sẽ KHÔNG cập nhật metadata nào của file?",
+    "opts": {
+      "A": "File Type",
+      "B": "File Size",
+      "C": "Accessed Time",
+      "D": "Modified Time"
+    },
+    "ans": "A",
+    "type": "mcq"
+  },
+  {
+    "id": 306,
+    "q": "Thuật toán nào sau đây KHÔNG phải là thuật toán cấp phát của kỹ thuật phân vùng tĩnh?",
+    "opts": {
+      "A": "First Fit",
+      "B": "Best Fit",
+      "C": "Worst Fit",
+      "D": "Next Fit"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 307,
+    "q": "Mức RAID nào kết hợp cả nhân đôi dữ liệu và trải đều dữ liệu để vừa đảm bảo hiệu năng vừa có khả năng chịu lỗi cao?",
+    "opts": {
+      "A": "RAID 0",
+      "B": "RAID 1",
+      "C": "RAID 5",
+      "D": "RAID 10"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 308,
+    "q": "Vị trí của toán hạng trong lệnh KHÔNG thể nằm ở đâu?",
+    "opts": {
+      "A": "Thanh ghi",
+      "B": "Bộ nhớ",
+      "C": "Cache",
+      "D": "Trực tiếp trong lệnh"
+    },
+    "ans": "D",
+    "type": "mcq"
+  },
+  {
+    "id": 309,
+    "q": "Transfer time trong đĩa HDD phụ thuộc trực tiếp vào yếu tố nào?",
+    "opts": {
+      "A": "Kích thước dữ liệu và tốc độ truyền của thiết bị",
+      "B": "Số lượng process đang nằm trong Ready Queue",
+      "C": "Số lượng file đang mở bởi tiến trình người dùng",
+      "D": "Vị trí hiện tại của con trỏ đọc trong ring buffer"
+    },
+    "ans": "A",
+    "type": "mcq"
   }
 ]

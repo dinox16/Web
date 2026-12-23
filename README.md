@@ -47,12 +47,38 @@ tests/                  Unit test
 
 ## Thêm đề mới
 
+Thả file đề (`.docx` hoặc `.json`) vào `data/incoming/<mã môn>/`, rồi chạy:
+
 ```bash
-python -m back.tools de_thi.docx --mode auto --subject is385 -o data/quizzes/is385.json --pretty
-python -m back.validate_quizzes
+python -m back.import_quiz --inbox --dry-run   # xem trước báo cáo
+python -m back.import_quiz --inbox             # ghi thật
 ```
 
-Đáp án trong file Word được nhận diện bằng in đậm, `**D. ...**` hoặc dấu `*` ở cuối lựa chọn. Ghi chú dạng `*(...)*` được tách sang trường `note` và chỉ hiện sau khi nộp bài.
+Hoặc truyền file trực tiếp:
+
+```bash
+python -m back.import_quiz de_moi.docx --subject is385
+```
+
+Mỗi câu trong đề mới được so với `data/quizzes/<mã môn>.json` (bỏ qua hoa/thường, dấu câu, dấu tiếng Việt và thứ tự lựa chọn):
+
+| Kết quả | Xử lý |
+|---|---|
+| mới | thêm vào cuối, id nối tiếp |
+| gần giống (≥ 90%, chỉnh bằng `--threshold`) | thêm vào và liệt kê trong báo cáo để xem lại |
+| trùng | bỏ qua |
+| bổ sung đáp án (đề cũ chưa có đáp án) | điền đáp án vào câu cũ |
+| xung đột đáp án | không thêm, báo ra, mã thoát 1 |
+
+Chưa có file của mã môn thì tạo mới. Trước khi ghi đè, file cũ được sao lưu thành `.json.bak`. Ảnh được đặt tên theo id mới và không ghi đè ảnh có sẵn. File xử lý xong được chuyển vào `data/incoming/_done/<mã môn>/`; file có xung đột được giữ lại để sửa rồi chạy lại (chạy lại nhiều lần không tạo câu trùng).
+
+Chỉ chuyển một file Word sang JSON (không so sánh):
+
+```bash
+python -m back.tools de_thi.docx --mode auto --subject is385 -o out.json --pretty
+```
+
+Kiểm tra toàn bộ đề: `python -m back.validate_quizzes`
 
 ## Test
 
